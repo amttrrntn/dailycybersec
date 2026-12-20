@@ -1,1 +1,35 @@
-Toto je testovací súbor pre denný security prehľad. Ak počuješ túto vetu v ElevenReaderi, cesta z GitHubu cez Skratku funguje. Zajtra ráno tu bude skutočný prehľad.
+Security prehľad na nedeľu, dvadsiateho decembra.
+
+Začnem tým, čo sa týka aj vás, ak máte v správe firemnú infraštruktúru. Dnes končí termín americkej agentúry CISA pre tri aktívne zneužívané chyby: v bráne Barracuda pre e-mail, v systéme Ping Identity PingAM a v systéme Drupal. A zajtra, v pondelok, končí termín pre Mitel MiCollab, čo je telefónna a konferenčná ústredňa. Termíny platia formálne pre americké úrady, pre ostatných sú signálom, čo riešiť ako prvé.
+
+Teraz zraniteľnosti.
+
+Mitel MiCollab má osem zneužívaných chýb. Mitel podľa dostupných správ potvrdil zneužívanie pri každej z nich. Medzi nimi je nahrávanie súboru s hodnotením deväť celých deväť, vstup príkazov bez prihlásenia, ak útočník pozná identifikátor konferencie, aj pevne zakódované heslo. Zaujímavý je posun v oprave. Ešte pred týždňom výrobca len pripravoval aktualizácie. Teraz jeden zdroj uvádza, že odporúča upgrade na verziu desať celých tri s prvou záplatou a doplnkové sprísnenie. Advisory výrobcu som nečítal, takže ber to ako informáciu z druhej ruky. Kto má túto ústredňu dostupnú z internetu, mal by ju opraviť a potom hľadať nové účty a podozrivé spojenia. Oprava totiž nevyženie útočníka, ktorý je už vnútri.
+
+Podobný príbeh majú firewally Cisco, SAP a FortiWeb. Termín CISA pre ne uplynul v sobotu. Cisco vie o zneužívaní od novembra a nemá žiadne dočasné riešenie, pomôže len aktualizácia. A pri FortiWeb pozor: záložné administrátorské účty, ktoré útočník vytvoril, prežijú aktualizáciu. Samotná záplata teda nestačí.
+
+Zaujímavý je aj pohľad do rekordnej dávky z minulého utorka, dvadsaťdva záznamov v katalógu zneužívaných chýb. Keď som si ich spočítal podľa zoznamu v článku, štrnásť z nich pochádza z rokov dvetisícdvadsaťdva až dvetisícdvadsaťpäť. Teda staré chyby s dávno dostupnou opravou, napríklad v knižnici ADOdb alebo vo webovom serveri Apache. Je to moje spočítanie, nie údaj agentúry. Ale pointa je jasná: katalóg nie je len zoznam čerstvých zero-day chýb.
+
+Teraz incidenty.
+
+V štvrtok čelil kybernetickému útoku poľský koncern Orlen. Rafinériu v Płocku odpojili od informačných systémov, zastavilo sa obchodovanie s plynom na burze a niektoré čerpacie stanice mali problémy s platbami. Dodávky paliva podľa dostupných správ narušené neboli. Zasiahnutá bola aj česká pobočka, ktorá mala dočasné obmedzenia objednávok. Hovorca Orlenu povedal len, že útok bol pravdepodobne z východu. Žiadna skupina nebola pomenovaná, takže to treba brať ako vyjadrenie firmy, nie ako preukázanú atribúciu. Typ útoku zatiaľ nie je známy.
+
+Ďalej Redis. Útočník sa dostal k testovacej službe, pomocou kľúča prečítal uložené prihlasovacie údaje, a potom cez ukradnuté tokeny z GitHubu pridával škodlivé workflowy do repozitárov. Odniesol si zálohy z dvadsiatich šiestich databáz zákazníkov. Redis tvrdí, že nijaký jeho softvér ani balík nebol zmenený. Je to vyhlásenie firmy, nezávisle overené to nie je.
+
+A tri správy o údajoch, ktoré sa nedajú vziať späť. Španielska platobná brána Redsys priznala, že mohlo byť postihnutých okolo päťsto tisíc kariet, a to len pri ručnom zadávaní čísla karty. Spôsob útoku firma nezverejnila. Deloitte oznámila únik mzdových údajov takmer štyristo tisíc ľudí, a od incidentu do oznámenia uplynuli takmer tri mesiace. A Booking.com informuje, že napadnutý bol poskytovateľ overovania identity, takže mohli uniknúť údaje z dokladov aj selfie fotky. Počet postihnutých nie je známy. Heslo si zmeníte, ale tvár nie.
+
+Teraz špionážny softvér a štátni aktéri.
+
+Výskumníci z Citizen Lab pripísali firme Candiru exploit na aplikáciu WeChat, ktorý nevyžaduje ani jedno kliknutie. Stačí žiadosť o priateľstvo. Zaujímavé je tvrdenie, že dizajn ovládacieho panela naznačuje možnú pomoc umelej inteligencie pri tvorbe exploitu. Zdôrazňujem, že je to hypotéza výskumníkov, nie dokázaný fakt. Tencent medzitým vydal aktualizácie.
+
+Ruský hacker Artem Revenskii dostal sto mesiacov väzenia. Americké ministerstvo spravodlivosti ho spája so skupinou Sektor šestnásť, ktorá podľa neho cielila na priemyselné riadiace systémy v Amerike a Európe. Je to súdny záznam, nie dôkaz o súvislosti s Orlenom.
+
+Teraz umelá inteligencia.
+
+Firma Hunt.io zverejnila prehľad nástrojov ako ARTEX a CyberStrikeAI. Počet internetových adries s týmto nástrojom vyrástol za mesiac z necelých štyritisíc na viac než štrnásťtisíc. Lenže autori sami upozorňujú, že prítomnosť nástroja nie je dôkaz kompromitácie. Nástroj môže bežať aj u pentestera alebo výskumníka. Pri takzvaných útokoch s umelou inteligenciou sa tak miešajú tri druhy dôkazov: sken internetu, vyhlásenie firmy, napríklad Allstate, a správa výrobcu, napríklad Microsoftu pri incidente DEUTZ. Nie sú rovnako silné.
+
+Na záver regulácia. Európska komisia uložila TikToku pokutu jedna celá deväťdesiatjeden miliardy eur za návykový dizajn podľa Aktu o digitálnych službách. Je to zatiaľ najvyššia pokuta podľa tohto predpisu. TikTok sa bude odvolávať.
+
+Vzory dnešného dňa. Prvý: termíny tesne pred sviatkami a cez víkend, keď je v tímoch najmenej ľudí. Druhý: záplata často nestačí, treba čistiť, a to pri Cisco, FortiWeb, Barracude aj Mitel. Tretí: firmy zvyknú povedať dátum aj počet, ale nepovedia, ako sa útočník dostal dnu. A štvrtý: čoraz častejšie sa spomína umelá inteligencia, ale kvalita dôkazov sa veľmi líši.
+
+Plná verzia s odkazmi a rozlíšením faktov od tvrdení je v samostatnom súbore.
