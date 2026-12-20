@@ -1,0 +1,1 @@
+Toto je testovací súbor pre denný security prehľad. Ak počuješ túto vetu v ElevenReaderi, cesta z GitHubu cez Skratku funguje. Zajtra ráno tu bude skutočný prehľad.
