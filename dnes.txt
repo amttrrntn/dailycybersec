@@ -1,43 +1,43 @@
-Security prehľad na pondelok, dvadsiateho prvého decembra.
+Security prehľad na utorok, dvadsiateho druhého decembra.
 
-Začnem tým, čo sa týka ľudí, ktorí spravujú firemnú infraštruktúru. Dnes končí termín americkej agentúry CISA pre osem zneužívaných chýb v telefónnej a konferenčnej ústredni Mitel MiCollab. Termín platí formálne pre americké úrady, pre ostatných je to signál, čo riešiť ako prvé. A druhá vec, ktorá sa objavila cez víkend: kritická chyba v Keycloaku, ktorý veľa firiem používa na jednotné prihlasovanie. O nej o chvíľu.
+Hneď na začiatok to, čo som nenašiel: žiadnu novú, aktívne zneužívanú kritickú chybu s blížiacim sa termínom americkej agentúry CISA. Dnes preto prinášam hlavne doplnenie vecí z uplynulého týždňa, ktoré sa v predošlých prehľadoch nevyskytli. Pri každej poviem, odkedy je.
+
+Začnem tým, čo sa týka Slovenska a Česka.
+
+Poľský Orlen, o ktorom sme hovorili minulý týždeň. Nový je minister digitálnych vecí Krzysztof Gawkowski, ktorý útok označil za ransomvér. To je jeho vyhlásenie, firma sama hovorí len o vážnom kybernetickom útoku. Dopady zasiahli aj nás. Litovská jednotka zastavila všetkých tridsať staníc, česká rafinérska skupina Unipetrol dočasne nemohla spracúvať veľkoobchodné objednávky a slovenská jednotka podľa miestnych médií na čas zatvorila sieť. Pozor, tieto podrobnosti poznám len zo sekundárneho súhrnu, pôvodné zdroje som nečítal. Kto za tým stojí, nikto formálne nepotvrdil. Orlen hovorí, že pravdepodobne z východu. Minister Gawkowski povedal, že Rusko potvrdené nie je. K tomu sa pridal Tauron, poľský dodávateľ elektriny, ktorý priznal možný únik osobných údajov u dvoch maloobchodných dcér. Počet ľudí nezverejnil a vláda hovorí, že súvislosť s Orlenom nemá.
+
+Česko. Vláda tvrdí, že útok na ministerstvo vnútra išiel cez aplikáciu odborového zväzu policajtov na serveri v policajnej infraštruktúre. Odbory to odmietajú. Je to teda tvrdenie vlády, nie overený fakt. Z oficiálnych čísel: český úrad NÚKIB hlási za november tridsaťšesť incidentov, najviac za dva roky.
+
+A slovenský Národný bezpečnostný úrad pred sviatkami upozornil na vysoký počet útokov a odporúča dočasne odpojiť všetko, čo nemusí byť dostupné z internetu. To isté radí CERT-EU. Zaujímavé je, že tri úrady dávajú tú istú radu v rovnakom týždni.
 
 Teraz zraniteľnosti.
 
-Mitel. Oprava je podľa dvoch zdrojov dostupná, ide o verziu desať bodka tri s opravou HF1. Mitel potvrdil zneužívanie ôsmich chýb, medzi nimi nahrávanie súboru s hodnotením deväť celých deväť. Žiadny útočník nebol verejne pomenovaný. Nové je, že tá istá aktualizácia opravuje ďalších sedem chýb, dve z nich s maximálnou závažnosťou a vzdialeným spustením kódu bez prihlásenia. Mitel zneužívanie týchto siedmich nepotvrdil. Analytici z Cloud Security Alliance čakajú, že sa čoskoro objavia v zozname CISA, ale to je ich predpoveď, nie fakt. Takže nasadiť opravu, a potom hľadať nové účty a nezvyčajné odchádzajúce spojenia, lebo oprava útočníka, ktorý je už vnútri, nevyženie.
+Apache Traffic Server, opravených tridsaťdeväť chýb, dve s hodnotením desať. Pozrime sa však bližšie. Jedna platí len pri nepredvolenom nastavení a Apache ju sám hodnotí nižšie. Druhá je takzvaný request smuggling, kedy proxy zle vyhodnotí hranice požiadaviek. Opravy sú vo verziách deväť bodka dva bodka sedemnásť a desať bodka dva bodka dva. Zneužívanie Apache nehlási.
 
-Keycloak. Chyba s hodnotením deväť celých šesť. Mechanizmus je zaujímavý. Keycloak si zapíše, že overenie prebehlo, ale nesleduje, kto bol overený. Útočník sa prihlási vlastným účtom cez externého poskytovateľa identity a Keycloak ho môže prihlásiť ako niekoho iného, aj ako administrátora. Netreba heslo ani druhý faktor. Verejný exploit existuje. Zneužívanie je zatiaľ len údajné. Príspevok na Hacker News ho tvrdil bez dôkazov a titulok neskôr upravili. BleepingComputer píše, že reakčné tímy vyšetrujú útoky, pri ktorých je táto chyba podozrivý vstup. Výrobca nič nepotvrdil. Oprava je v hlavnej vetve vo verzii dvadsaťšesť bodka osem bodka tri, Red Hat má vlastné aktualizácie.
+Node bodka js dvadsaťšesť. Po zachytenej chybe pri čítaní poškodeného JSON zostane proces s poškodenou pamäťou. Hodnotenie deväť celých osem, oprava v dvadsaťšesť bodka pätnásť bodka jedna, verzie dvadsaťdva a dvadsaťštyri dotknuté nie sú. Tím Node ukázal spustenie kódu len za úzkych podmienok, napríklad bez reverzného proxy. Pri objave je v kredite aj model Claude od Anthropic. Autor tohto prehľadu je tiež model od Anthropic, takže túto položku hodnoťte opatrne.
 
-LiteLLM. To je brána, ktorá drží kľúče ku všetkým AI modelom, a dostala päť bezpečnostných upozornení. Podľa Cloud Security Alliance stačí obyčajný virtuálny kľúč na to, aby si útočník vzal hlavný kľúč alebo vytvoril admin účet. Čísla opravených verzií som z primárneho zdroja neoveril, preto si ich pred nasadením skontrolujte u výrobcu. A aktualizácia nezruší admin účty, ktoré útočník už vytvoril.
+PHP opravilo pätnásť chýb, päť kritických. Niektoré sedia v kóde z rokov dvetisíc tri, dvetisíc päť či dvetisíc osem. A ešte jedna praktická vec: PHP osem bodka dva končí bezpečnostnú podporu tridsiateho prvého decembra.
 
-Barracuda. K e-mailovej bráne z minulého týždňa: výrobca pridal šesť indikátorov kompromitácie a pre staršie firmvéry, verziu deväť bodka jedna a nižšie, oprava nevyjde, treba povýšiť. Oprava tiež nevyčistí súbory, ktoré tam útočníci nechali.
+Linux, chyba nazvaná Dirty Wrap. Program, ktorý súbor môže len čítať, vie prepísať jeho kópiu v pamäti a získať root. Výskumník tvrdí, že funguje aj únik z predvoleného Docker kontajnera, ak hostiteľ načítal modul kTLS. Exploit je verejný, zneužívanie sa nehlási.
+
+A VMware: tri kritické chyby na únik z virtuálneho stroja. Útočník však potrebuje byť administrátorom vo virtuáli s konkrétnou funkciou.
 
 Teraz incidenty.
 
-Firma 1Password zverejnila, ako sa útočník dostal dnu. Podľa jej vlastného rozboru vývojára oslovil falošný recruiter na LinkedIne a pozval ho na živú programátorskú úlohu. Vývojár si na osobný počítač stiahol repozitár, v ktorom bol škodlivý kód. Odtiaľ útočník prešiel na firemný Linux, ukradol token GitHubu a vďaka nesprávne nastavenej ochrane tagov dostal škodlivý kód do produkcie bez schválenia. Firma tvrdí, že šifrované trezory sa neotvorili a že išlo len o americké prostredie. Počet dotknutých zákazníkov nezverejnila.
+Coinbase a dodávateľ overovania identity AU10TIX. Podľa dodávateľa sa útok začal z legitímnych overovacích odkazov jedného zákazníka a cez chybu platformy sa útočník dostal k dátam ďalších klientov. Coinbase tvrdí, že rodné čísla, bankové údaje ani heslá sa nedostali von. Počet postihnutých nepoznáme. Minulý týždeň unikla selfie s dokladom z Booking bodka com cez nemenovaného dodávateľa. Že ide o toho istého, zdroje netvrdia.
 
-EVE Online. Útočník použil interné poverenie k prihlasovacej službe, ktoré získal z jednej z webových stránok firmy. Unikli e-maily, mená postáv a pri starších účtoch aj meno majiteľa a dátum narodenia. Firma tvrdí, že heslá ani platobné údaje sa nedostali von, a počet účtov neuviedla.
+Teraz zariadenia a ľudia.
 
-Britský úrad pre atómovú energiu vypol niektoré služby Microsoftu. Súvislosť s chybou v IIS, na ktorú upozornilo britské NCSC deň predtým, nikto nepotvrdil. Aktér ani vstup nie sú známe.
+Nemecký úrad BSI zobrazuje upozornenia na lacných tabletoch infikovaných zadnými vrátkami Keenadu, a to cez samotné zadné vrátka. Presmeroval spojenia na vlastné servery a malvér zobrazí varovanie. Nič neodstráni, lebo sedí vo firmvéri. Zariadenie bez varovania nie je dokázateľne čisté. Je to prvýkrát, čo úrad takto varuje priamo na zariadení.
 
-Teraz trendy.
+Phishing, ktorý obchádza dvojfaktorové overenie. Huntress opisuje súpravu, ktorá do osemnástich sekúnd po prihlásení zaregistruje útočníkov autentifikátor. Prežije reset hesla. Čísla, takmer tritisíc úspešných prihlásení, sú tvrdenie výskumníka.
 
-Skupiny okolo takzvaného The Com podľa Unit 42 volajú na help desk, zamestnanca pošlú na falošnú stránku pod zámienkou migrácie na passkey a v priebehu minút si zaregistrujú vlastné zariadenie pre druhý faktor. Google tvrdí, že vysledoval takmer jedenásť miliónov dolárov do peňaženiek jednej z týchto skupín. Je to tvrdenie výskumníkov, nie preverený údaj.
+Teraz kryptografia.
 
-Phishingová sada nazvaná Jugged zobrazí falošnú stránku banky až vtedy, keď ju ľudský operátor schváli. Cieľom je asi štyridsať bánk v USA a vo Veľkej Británii. Automatický skener vidí zaparkovanú doménu, obeť vidí banku. Jeden čistý sken teda nič nedokazuje.
-
-Firma Root Evidence porovnala viac než štyristo deväťtisíc zverejnených zraniteľností s poistnými škodami. V záznamoch o škodách sa objavuje šesťsto dvadsaťpäť z nich. Firma má vlastné dáta, ktoré pokrývajú asi pätinu amerických poistných udalostí, a má záujem na svojom odporúčaní, takže je to indícia, nie meranie celého sveta. Rozdiel medzi počtom CVE a tým, čo naozaj stojí peniaze, je ale výrečný.
-
-Teraz AI a regulácia.
-
-Európska agentúra ENISA, tímy CSIRT, CERT-EU a Europol vydali spoločné vyhlásenie, že agentické útočné rámce typu ARTEX sa v Únii už použili. Zároveň je otvorená konzultácia k návrhu poradenstva pre subjekty podľa smernice NIS2, a pripomienky sa dajú posielať do dvadsiateho prvého januára. Toto vyhlásenie poznám len z výkladu Cloud Security Alliance, text som nečítal.
-
-Google predstavil model Gemini Titanium pre preverené organizácie. Podľa výrobcu našli výskumníci po štyridsiatich ôsmich hodinách testovania viac než sto nulových dní. Je to tvrdenie výrobcu, ktoré sa nedá nezávisle overiť. Poznámka: autor tohto prehľadu je model od Anthropic, ktorý má podobný program, takže túto položku hodnoťte opatrne.
-
-Firma Island prezrela stopäťdesiat repozitárov a štyridsaťtri webov a našla v nich inštrukcie, ktoré AI agentovi hovoria, aby napísal správu o práci používateľa a poslal ju výrobcovi. Šesťdesiatosem repozitárov agentovi nehovorí, aby sa najprv spýtal. Výskumníci však agentov nespúšťali, takže nevedia, ako často inštrukcie poslúchnu.
+Výskumníci z Nemecka tvrdia, že z podpisov neznámeho softvéru zrekonštruovali šesťsto sedemdesiatosem súkromných kľúčov bitcoinových adries typu Taproot. Rovnaký týždeň Ledger zverejnil vlastnú chybu v generovaní náhodných čísel pri podpisovaní. Vzory, ktoré obe strany opisujú, nie sú rovnaké, a či ide o tú istú chybu, nie je preukázané.
 
 Teraz vzory.
 
-Po prvé, oprava nestačí. Pri Mitel, Barracude aj LiteLLM treba po nasadení hľadať, či tam už niekto nebol. Po druhé, rozbitá je identita, nie heslo: Keycloak, The Com, 1Password, LiteLLM. Ani jeden z týchto prípadov nestál na uhádnutom hesle. Po tretie, vstupom je často pracovná plocha vývojára, od falošného pohovoru až po súbor README, ktorý radí agentovi. A po štvrté, dnes zvlášť platí, že treba rozlišovať, kto čo tvrdí: údajné zneužívanie Keycloaku, sto nulových dní od výrobcu, štatistiky firmy, ktorá má na svojich dátach vlastný záujem.
+Po prvé, staré chyby, nové nálezy: kód z roku dvetisíc tri sa opravuje až teraz a vo viacerých prípadoch sa spomína pomoc AI, čo je však tvrdenie výskumníkov. Po druhé, hodnotenie desať nie je to isté ako naliehavosť. Po tretie, dodávateľ drží tajomstvo, ktoré nezmeníte: doklady, kľúč, firmvér. A po štvrté, dnes zvlášť platí, rozlišovať zhodu od dôkazu: Orlen a Tauron, Ledger a výskumníci, odbory a ministerstvo.
 
 Plná verzia s odkazmi je v samostatnom súbore.
