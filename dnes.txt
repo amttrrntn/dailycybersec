@@ -1,43 +1,43 @@
-Security prehľad na utorok, dvadsiateho druhého decembra.
+Security prehľad na stredu, dvadsiateho tretieho decembra.
 
-Hneď na začiatok to, čo som nenašiel: žiadnu novú, aktívne zneužívanú kritickú chybu s blížiacim sa termínom americkej agentúry CISA. Dnes preto prinášam hlavne doplnenie vecí z uplynulého týždňa, ktoré sa v predošlých prehľadoch nevyskytli. Pri každej poviem, odkedy je.
+Hneď na úvod dve veci. Prvá: nenašiel som dnes nový záznam v zozname zneužívaných chýb americkej agentúry CISA s blížiacim sa termínom, takže nič také neprinášam. Druhá: pri väčšine správ z The Hacker News som mal len krátke ukážky z titulnej strany, plné články sa mi načítať nepodarilo. Pri každej veci, kde je detail tenký, to poviem.
 
-Začnem tým, čo sa týka Slovenska a Česka.
+Začnem tým, čo môže vyžadovať akciu v priebehu týchto dní.
 
-Poľský Orlen, o ktorom sme hovorili minulý týždeň. Nový je minister digitálnych vecí Krzysztof Gawkowski, ktorý útok označil za ransomvér. To je jeho vyhlásenie, firma sama hovorí len o vážnom kybernetickom útoku. Dopady zasiahli aj nás. Litovská jednotka zastavila všetkých tridsať staníc, česká rafinérska skupina Unipetrol dočasne nemohla spracúvať veľkoobchodné objednávky a slovenská jednotka podľa miestnych médií na čas zatvorila sieť. Pozor, tieto podrobnosti poznám len zo sekundárneho súhrnu, pôvodné zdroje som nečítal. Kto za tým stojí, nikto formálne nepotvrdil. Orlen hovorí, že pravdepodobne z východu. Minister Gawkowski povedal, že Rusko potvrdené nie je. K tomu sa pridal Tauron, poľský dodávateľ elektriny, ktorý priznal možný únik osobných údajov u dvoch maloobchodných dcér. Počet ľudí nezverejnil a vláda hovorí, že súvislosť s Orlenom nemá.
+Ivanti vypol svoju cloudovú službu na správu IT požiadaviek. Podľa výrobcu sa útočníci dostali do databázy poverení, ktoré mu zákazníci dali na prepojenie s inými službami. Britský partner Nomios videl, že sa tieto poverenia použili na prihlásenie do tenantov zákazníkov v cloude Microsoftu. Ivanti hovorí o obmedzenom počte prostredí. Službu pozastavilo v nedeľu ráno a odhad obnovy nedalo. Microsoft vedie aktivitu pod označením Storm tri štyri dva deväť a tvrdí, že od devätnásteho decembra niekto zneužíva aplikačné poverenia na prístup do poštových schránok. Microsoft zároveň podozrieva, že kampaň je asistovaná umelou inteligenciou. Je to podozrenie, nie potvrdený nález, a z toho, čo som čítal, nevidno, na čom stojí.
 
-Česko. Vláda tvrdí, že útok na ministerstvo vnútra išiel cez aplikáciu odborového zväzu policajtov na serveri v policajnej infraštruktúre. Odbory to odmietajú. Je to teda tvrdenie vlády, nie overený fakt. Z oficiálnych čísel: český úrad NÚKIB hlási za november tridsaťšesť incidentov, najviac za dva roky.
-
-A slovenský Národný bezpečnostný úrad pred sviatkami upozornil na vysoký počet útokov a odporúča dočasne odpojiť všetko, čo nemusí byť dostupné z internetu. To isté radí CERT-EU. Zaujímavé je, že tri úrady dávajú tú istú radu v rovnakom týždni.
+Rovnaký vzor pri firme Click, predtým ClickDimensions. Marketingová platforma sa vypla po zneužití aplikačných tajomstiev zákazníkov. Zákazníkom radí odstrániť klientske tajomstvo v Entra a nezadávať nové, kým sa firma neozve. V titulku je osemnásť tenantov, ale čo to číslo znamená, neviem. Ak niekto vo vašej firme tieto služby používa, je to vec na dnes, nie na január. A tajomstvo treba zrušiť u seba, oprava u dodávateľa ho nevráti.
 
 Teraz zraniteľnosti.
 
-Apache Traffic Server, opravených tridsaťdeväť chýb, dve s hodnotením desať. Pozrime sa však bližšie. Jedna platí len pri nepredvolenom nastavení a Apache ju sám hodnotí nižšie. Druhá je takzvaný request smuggling, kedy proxy zle vyhodnotí hranice požiadaviek. Opravy sú vo verziách deväť bodka dva bodka sedemnásť a desať bodka dva bodka dva. Zneužívanie Apache nehlási.
+Apple opravil chybu v komponente na zálohovanie. Podľa vlastných slov vie o hlásení, že ju mohli zneužiť v mimoriadne sofistikovanom útoku proti vybraným jednotlivcom. Je to vyhlásenie výrobcu, detaily nezverejnil. Hodnotenie je sedem celých nula, teda nie vysoké, a napriek tomu ju Apple spája s cieleným útokom. Ktorá presne verzia obsahuje opravu, z toho, čo som čítal, neviem potvrdiť. Odporúčanie je jednoduché: aktualizovať.
 
-Node bodka js dvadsaťšesť. Po zachytenej chybe pri čítaní poškodeného JSON zostane proces s poškodenou pamäťou. Hodnotenie deväť celých osem, oprava v dvadsaťšesť bodka pätnásť bodka jedna, verzie dvadsaťdva a dvadsaťštyri dotknuté nie sú. Tím Node ukázal spustenie kódu len za úzkych podmienok, napríklad bez reverzného proxy. Pri objave je v kredite aj model Claude od Anthropic. Autor tohto prehľadu je tiež model od Anthropic, takže túto položku hodnoťte opatrne.
+Výskumník Gabriele Digregorio predviedol spustenie kódu v aplikácii Google Messages cez správu s prílohou, bez kliknutia. Je to ukážka výskumníka, nie pozorovaný útok, a Google podľa článku novšími verziami reťaz prerušil.
 
-PHP opravilo pätnásť chýb, päť kritických. Niektoré sedia v kóde z rokov dvetisíc tri, dvetisíc päť či dvetisíc osem. A ešte jedna praktická vec: PHP osem bodka dva končí bezpečnostnú podporu tridsiateho prvého decembra.
+A Jann Horn z Project Zero ukázal, že jednu kritickú chybu v Linuxe možno spustiť aj bez Multipath TCP. Test bežal na upravenom jadre a Horn netvrdí, že je to prakticky zneužiteľné. Oprava existuje od októbra.
 
-Linux, chyba nazvaná Dirty Wrap. Program, ktorý súbor môže len čítať, vie prepísať jeho kópiu v pamäti a získať root. Výskumník tvrdí, že funguje aj únik z predvoleného Docker kontajnera, ak hostiteľ načítal modul kTLS. Exploit je verejný, zneužívanie sa nehlási.
+Teraz dodávateľský reťazec, kde je dnes najlepšie zdokumentovaná vec.
 
-A VMware: tri kritické chyby na únik z virtuálneho stroja. Útočník však potrebuje byť administrátorom vo virtuáli s konkrétnou funkciou.
+Jeden účet na GitHube v dňoch osemnásteho a devätnásteho decembra otvoril dvadsať žiadostí o zlúčenie kódu v jedenástich verejných projektoch a každú hneď zavrel. Nepotreboval schválenie. Stačilo, že automatizácia projektu spustila jeho kód vedľa tajomstiev. Výskumníci zo StepSecurity potvrdili, že kód naozaj zbehol pri dvoch projektoch, medzi nimi Gemini CLI od Googlu, kde sa zachytil API kľúč. Pri ďalších siedmich je to len odvodené z časovania a pri dvoch neznáme. Iný zdroj píše, že kód zbehol v deviatich z jedenástich, čo je silnejšie tvrdenie, než čo vidno v pôvodnom rozbore. Google sa v textoch, ktoré som čítal, nevyjadril. Rozdiel oproti HashiCorp a Redis je v tom, že tu útočník nepotreboval ukradnúť ani jeden účet.
 
-Teraz incidenty.
+JFrog hlási takmer päťtisíc falošných skillov pre AI agentov na adresári skills bodka sh. Skilly inštalujú kradnutie údajov na Windowse a počty inštalácií boli nafúknuté, aby sa dostali vyššie v rebríčku. Je to tvrdenie jednej firmy a obete zatiaľ nepozorovali.
 
-Coinbase a dodávateľ overovania identity AU10TIX. Podľa dodávateľa sa útok začal z legitímnych overovacích odkazov jedného zákazníka a cez chybu platformy sa útočník dostal k dátam ďalších klientov. Coinbase tvrdí, že rodné čísla, bankové údaje ani heslá sa nedostali von. Počet postihnutých nepoznáme. Minulý týždeň unikla selfie s dokladom z Booking bodka com cez nemenovaného dodávateľa. Že ide o toho istého, zdroje netvrdia.
+A FBI upozorňuje, že severokórejská skupina TraderTraitor používala falošnú firmu CITA Lab na lákanie vývojárov z krypto firiem na falošné pohovory s testom kódu, ktorý inštaloval malvér. Infraštruktúra je podľa FBI od októbra vypnutá. Titulok to spája s krádežou z Binance, tú súvislosť som z dostupného textu nepotvrdil.
 
-Teraz zariadenia a ľudia.
+Teraz incidenty a podvody.
 
-Nemecký úrad BSI zobrazuje upozornenia na lacných tabletoch infikovaných zadnými vrátkami Keenadu, a to cez samotné zadné vrátka. Presmeroval spojenia na vlastné servery a malvér zobrazí varovanie. Nič neodstráni, lebo sedí vo firmvéri. Zariadenie bez varovania nie je dokázateľne čisté. Je to prvýkrát, čo úrad takto varuje priamo na zariadení.
+V Queenslande sa podľa hlásenia niekto cez Teams vydával za technickú podporu a získal prístup k asi jedenástim tisícom dokumentov ministerstva spravodlivosti, aj k dôverným údajom obetí a svedkov. Je to hlásené, nie potvrdené.
 
-Phishing, ktorý obchádza dvojfaktorové overenie. Huntress opisuje súpravu, ktorá do osemnástich sekúnd po prihlásení zaregistruje útočníkov autentifikátor. Prežije reset hesla. Čísla, takmer tritisíc úspešných prihlásení, sú tvrdenie výskumníka.
+Stručne k ďalším únikom. Japonský obchod Yodobashi Camera potvrdil expozíciu viac než desať miliónov e-mailových adries. Singapurské letisko Changi uvádza asi milión sedemstotisíc cestujúcich s pasovými údajmi. Mechanizmus pri nich zdroj neuvádza. V Amerike viaceré štáty vypli systémy nezamestnaneckých dávok. Označenie útok riadený umelou inteligenciou pochádza z jedného spravodajského zdroja a nevidel som preň dôkaz.
 
-Teraz kryptografia.
+ESET opisuje investičný podvod AuroraEx, ktorý na Androide získa prístup root a na iPhone sa tvári ako bezplatná VPN aplikácia. Cieľom je viac ako stopäťdesiat aplikácií na krypto peňaženky. Je to tvrdenie výskumníkov.
 
-Výskumníci z Nemecka tvrdia, že z podpisov neznámeho softvéru zrekonštruovali šesťsto sedemdesiatosem súkromných kľúčov bitcoinových adries typu Taproot. Rovnaký týždeň Ledger zverejnil vlastnú chybu v generovaní náhodných čísel pri podpisovaní. Vzory, ktoré obe strany opisujú, nie sú rovnaké, a či ide o tú istú chybu, nie je preukázané.
+Teraz Slovensko.
+
+Národný bezpečnostný úrad k správe z osemnásteho decembra uviedol aj konkrétny zoznam. Obmedziť oprávnenia, odstrániť staré účty, zmeniť predvolené heslá, skontrolovať prístupy dodávateľov. A zaujímavá vec: pred sviatkami určiť konkrétnych ľudí, ktorí majú právomoc systém vypnúť alebo izolovať, aby reakcia nečakala na návrat niekoho z dovolenky. Úrad hovorí o vysokom počte útokov, ale žiadne číslo neuvádza. Ani to, že podiel umelej inteligencie rastie, nepodložil dôkazom.
 
 Teraz vzory.
 
-Po prvé, staré chyby, nové nálezy: kód z roku dvetisíc tri sa opravuje až teraz a vo viacerých prípadoch sa spomína pomoc AI, čo je však tvrdenie výskumníkov. Po druhé, hodnotenie desať nie je to isté ako naliehavosť. Po tretie, dodávateľ drží tajomstvo, ktoré nezmeníte: doklady, kľúč, firmvér. A po štvrté, dnes zvlášť platí, rozlišovať zhodu od dôkazu: Orlen a Tauron, Ledger a výskumníci, odbory a ministerstvo.
+Po prvé, poverenie, ktoré dáte dodávateľovi, je kľúč od vášho tenantu. Ivanti aj Click ukazujú, že oprava u dodávateľa ho nevráti. Po druhé, cudzí kód sa spustí bez účtu a bez schválenia len preto, že kanál vyzerá dôveryhodne: zavretá žiadosť v automatizácii, rebríček skillov, recruiter s úlohou. Po tretie, falošný pohovor sa objavuje tretíkrát za štyri týždne. A po štvrté, treba rozlišovať, kto ukazuje artefakt a kto len hovorí AI: StepSecurity ukazuje logy, Microsoft zatiaľ len podozrenie.
 
 Plná verzia s odkazmi je v samostatnom súbore.
