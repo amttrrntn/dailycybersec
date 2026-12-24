@@ -1,43 +1,41 @@
-Security prehľad na stredu, dvadsiateho tretieho decembra.
+Security prehľad na štvrtok, dvadsiateho štvrtého decembra.
 
-Hneď na úvod dve veci. Prvá: nenašiel som dnes nový záznam v zozname zneužívaných chýb americkej agentúry CISA s blížiacim sa termínom, takže nič také neprinášam. Druhá: pri väčšine správ z The Hacker News som mal len krátke ukážky z titulnej strany, plné články sa mi načítať nepodarilo. Pri každej veci, kde je detail tenký, to poviem.
+Hneď na úvod dve veci. Prvá: dve zraniteľnosti majú termín americkej agentúry CISA na zajtra, teda na Boží hod, a obe sú v bežných produktoch. Druhá: pri väčšine správ z The Hacker News som mal len krátke ukážky z titulnej strany, plné články sa mi načítať nepodarilo. Pri každej veci, kde je detail tenký, to poviem.
 
-Začnem tým, čo môže vyžadovať akciu v priebehu týchto dní.
+Začnem tým, čo môže vyžadovať akciu v priebehu dnešného dňa.
 
-Ivanti vypol svoju cloudovú službu na správu IT požiadaviek. Podľa výrobcu sa útočníci dostali do databázy poverení, ktoré mu zákazníci dali na prepojenie s inými službami. Britský partner Nomios videl, že sa tieto poverenia použili na prihlásenie do tenantov zákazníkov v cloude Microsoftu. Ivanti hovorí o obmedzenom počte prostredí. Službu pozastavilo v nedeľu ráno a odhad obnovy nedalo. Microsoft vedie aktivitu pod označením Storm tri štyri dva deväť a tvrdí, že od devätnásteho decembra niekto zneužíva aplikačné poverenia na prístup do poštových schránok. Microsoft zároveň podozrieva, že kampaň je asistovaná umelou inteligenciou. Je to podozrenie, nie potvrdený nález, a z toho, čo som čítal, nevidno, na čom stojí.
+ServiceNow. Výrobca potvrdil kritickú chybu v platforme ServiceNow AI Platform. Neprihlásený útočník môže obísť ochranu skriptového sandboxu a spustiť vlastný kód. Firma sama hovorí, že zaznamenala obmedzené zneužitie ešte pred opravou, a dotknutých zákazníkov kontaktovala priamo. Hodnotenie je podľa jedného zdroja deväť celých tri, druhý zdroj žiadne číslo neuvádza. Hostované inštancie firma už opravila. Kto má vlastnú inštaláciu, musí aktualizovať sám. CISA žiada federálne úrady, aby to vyriešili do piatku. Kto zneužíva a koľko zákazníkov je zasiahnutých, nevedno.
 
-Rovnaký vzor pri firme Click, predtým ClickDimensions. Marketingová platforma sa vypla po zneužití aplikačných tajomstiev zákazníkov. Zákazníkom radí odstrániť klientske tajomstvo v Entra a nezadávať nové, kým sa firma neozve. V titulku je osemnásť tenantov, ale čo to číslo znamená, neviem. Ak niekto vo vašej firme tieto služby používa, je to vec na dnes, nie na január. A tajomstvo treba zrušiť u seba, oprava u dodávateľa ho nevráti.
+Apple. Oprava chyby v zálohovaní, ktorú Apple sám spája s extrémne sofistikovaným útokom proti vybraným ľuďom, je teraz v zozname zneužívaných chýb s rovnakým termínom. Oprava je v iOS dvadsaťsedem bodka tri bodka jedna. Apple detaily nezverejnil a zdroje sa rozchádzajú, či ide o SQL injection alebo o spustenie kódu. Objaviteľmi sú Maddie Stone z OpenAI a Bill Marczak z Citizen Lab. To, že chybu nahlásili, nič nehovorí o tom, kto ju zneužíva.
 
-Teraz zraniteľnosti.
+Trellix. Výrobca potvrdil, že už piateho decembra zaznamenal zneužívanie zraniteľnosti v zariadeniach Trellix HX, po hláseniach od malého počtu zákazníkov. Neprihlásený útočník môže prevziať zariadenie vystavené do internetu. Tri chyby dostali čísla až štrnásteho decembra a nevieme, ktorá z nich bola nulový deň. Dôležitá je rada výrobcu: čistý stav sa podľa nich potvrdí až po reštarte. Opravy samy nestačia, treba hľadať stopy. Sekundárny zdroj uvádza aj rozpor, že záznam CISA hovorí o žiadnom zneužívaní. Ten rozpor neviem vysvetliť.
 
-Apple opravil chybu v komponente na zálohovanie. Podľa vlastných slov vie o hlásení, že ju mohli zneužiť v mimoriadne sofistikovanom útoku proti vybraným jednotlivcom. Je to vyhlásenie výrobcu, detaily nezverejnil. Hodnotenie je sedem celých nula, teda nie vysoké, a napriek tomu ju Apple spája s cieleným útokom. Ktorá presne verzia obsahuje opravu, z toho, čo som čítal, neviem potvrdiť. Odporúčanie je jednoduché: aktualizovať.
+A OpenWrt opravil trinásť rokov starú chybu vo webovom serveri routera. Neprihlásený prístup, root, hodnotenie deväť celých osem. Predvolený firewall blokuje internet, takže hrozba je zvnútra siete. Je to zatiaľ len ukážka z The Hacker News.
 
-Výskumník Gabriele Digregorio predviedol spustenie kódu v aplikácii Google Messages cez správu s prílohou, bez kliknutia. Je to ukážka výskumníka, nie pozorovaný útok, a Google podľa článku novšími verziami reťaz prerušil.
+Teraz incidenty.
 
-A Jann Horn z Project Zero ukázal, že jednu kritickú chybu v Linuxe možno spustiť aj bez Multipath TCP. Test bežal na upravenom jadre a Horn netvrdí, že je to prakticky zneužiteľné. Oprava existuje od októbra.
+Yazio, nemecká aplikácia na počítanie kalórií, potvrdila, že niekto použil ukradnuté technické poverenia voči internému analytickému systému. Stalo sa to v polovici novembra, zverejnené bolo až druhého decembra. Uniklo meno, e-mail, dátum narodenia, váha, výška a ciele. Podľa firmy neuniklo heslo ani číslo karty. Firma číslo postihnutých neuviedla. Dvadsaťšesť a pol milióna pochádza od úradu na ochranu údajov a z podania v Texase, nie od firmy. Útočníci chceli dvadsaťpäťtisíc eur a firma odmietla.
 
-Teraz dodávateľský reťazec, kde je dnes najlepšie zdokumentovaná vec.
+Konami priznalo prienik do svojho obchodu Konami Style. Až dva a štvrť milióna registrácií, najstaršie z roku dvetisíctri, a ďalšie transakcie. Firma tvrdí, že heslá ani karty neuniklo, ale ako sa útočník dostal dnu, nepovedala.
 
-Jeden účet na GitHube v dňoch osemnásteho a devätnásteho decembra otvoril dvadsať žiadostí o zlúčenie kódu v jedenástich verejných projektoch a každú hneď zavrel. Nepotreboval schválenie. Stačilo, že automatizácia projektu spustila jeho kód vedľa tajomstiev. Výskumníci zo StepSecurity potvrdili, že kód naozaj zbehol pri dvoch projektoch, medzi nimi Gemini CLI od Googlu, kde sa zachytil API kľúč. Pri ďalších siedmich je to len odvodené z časovania a pri dvoch neznáme. Iný zdroj píše, že kód zbehol v deviatich z jedenástich, čo je silnejšie tvrdenie, než čo vidno v pôvodnom rozbore. Google sa v textoch, ktoré som čítal, nevyjadril. Rozdiel oproti HashiCorp a Redis je v tom, že tu útočník nepotreboval ukradnúť ani jeden účet.
+Konzorcium World Wide Web Consortium, skrátene W tri C, resetovalo heslá všetkých účtov po tom, čo útočník prišiel cez verejný validátor HTML a skopíroval hashe hesiel. Podľa organizácie bol vo vnútri tridsaťdva hodín. Je to tvrdenie organizácie z ukážky, plný článok som nečítal.
 
-JFrog hlási takmer päťtisíc falošných skillov pre AI agentov na adresári skills bodka sh. Skilly inštalujú kradnutie údajov na Windowse a počty inštalácií boli nafúknuté, aby sa dostali vyššie v rebríčku. Je to tvrdenie jednej firmy a obete zatiaľ nepozorovali.
+Teraz dodávateľský reťazec a cudzie prístupy.
 
-A FBI upozorňuje, že severokórejská skupina TraderTraitor používala falošnú firmu CITA Lab na lákanie vývojárov z krypto firiem na falošné pohovory s testom kódu, ktorý inštaloval malvér. Infraštruktúra je podľa FBI od októbra vypnutá. Titulok to spája s krádežou z Binance, tú súvislosť som z dostupného textu nepotvrdil.
+Ivanti a Click, tentoraz s novým detailom. Podľa Microsoftu si útočníci v tenantoch zákazníkov vytvorili vlastné klientske tajomstvá a prihlasovali sa nimi. Rotácia pôvodných poverení preto prístup nemusí zrušiť. Niektoré pridané tajomstvá expirujú až v decembri dvetisícdvadsaťosem. Microsoft nehlási, že by sa použili po rotácii, ale firmy by mali v Entra skontrolovať aplikácie a ich tajomstvá. Že ide o kampaň s pomocou umelej inteligencie, je zatiaľ len podozrenie Microsoftu, dôkaz som nevidel.
 
-Teraz incidenty a podvody.
+ScyllaDB. Útočník sa vrátil s poverením, ktoré firma už zmazala z build servera, ale vydávajúce služby ho stále uznávali. To tvrdí firma a jej firma na riešenie incidentov. Prístup mal k dátam jedenástich zákazníkov.
 
-V Queenslande sa podľa hlásenia niekto cez Teams vydával za technickú podporu a získal prístup k asi jedenástim tisícom dokumentov ministerstva spravodlivosti, aj k dôverným údajom obetí a svedkov. Je to hlásené, nie potvrdené.
+A PyMilvus. Škodlivá verzia balíka bola na PyPI asi tridsať minút cez vlastný release pipeline projektu. Výskumník tvrdí, že malvér pri zbere padá a nič neodošle. To je jeho názor, nie overený záver.
 
-Stručne k ďalším únikom. Japonský obchod Yodobashi Camera potvrdil expozíciu viac než desať miliónov e-mailových adries. Singapurské letisko Changi uvádza asi milión sedemstotisíc cestujúcich s pasovými údajmi. Mechanizmus pri nich zdroj neuvádza. V Amerike viaceré štáty vypli systémy nezamestnaneckých dávok. Označenie útok riadený umelou inteligenciou pochádza z jedného spravodajského zdroja a nevidel som preň dôkaz.
+Teraz aktéri.
 
-ESET opisuje investičný podvod AuroraEx, ktorý na Androide získa prístup root a na iPhone sa tvári ako bezplatná VPN aplikácia. Cieľom je viac ako stopäťdesiat aplikácií na krypto peňaženky. Je to tvrdenie výskumníkov.
+Americké ministerstvo spravodlivosti odtajnilo obžalobu proti dvom Francúzom, ktorých spája so ShinyHunters a BreachForums. Obvinenia sa týkajú vlámaní v rokoch dvetisícdvadsať a dvadsaťjeden a vydierania aspoň tridsiatich obetí. To sú tvrdenia obžaloby, nie rozsudky. V Holandsku prokurátori tvrdia, že hlavný vodca skupiny sa v septembri pokúsil objednať vraždu jedného z Francúzov a výskumníka z Googlu. Obvinený to popiera. Nemecká polícia zasa tvrdí, že neplnoletý prevádzkovateľ darknetového trhu používal AI agentov na písanie kódu. Je to tvrdenie vyšetrovateľov.
 
-Teraz Slovensko.
-
-Národný bezpečnostný úrad k správe z osemnásteho decembra uviedol aj konkrétny zoznam. Obmedziť oprávnenia, odstrániť staré účty, zmeniť predvolené heslá, skontrolovať prístupy dodávateľov. A zaujímavá vec: pred sviatkami určiť konkrétnych ľudí, ktorí majú právomoc systém vypnúť alebo izolovať, aby reakcia nečakala na návrat niekoho z dovolenky. Úrad hovorí o vysokom počte útokov, ale žiadne číslo neuvádza. Ani to, že podiel umelej inteligencie rastie, nepodložil dôkazom.
+Nakoniec umelá inteligencia a šifrovanie. Anthropic zverejnil, že jeho skener otvoreného kódu prispel k oprave vyše dvadsaťjedentisíc zraniteľností. Autor tohto prehľadu je model od Anthropic, takže ber to s týmto vedomím. Sú to čísla výrobcu, nie nezávislé meranie. A WhatsApp začal nasadzovať hybridné postkvantové šifrovanie pre individuálne chaty. Je to oznámenie firmy, nie reakcia na útok.
 
 Teraz vzory.
 
-Po prvé, poverenie, ktoré dáte dodávateľovi, je kľúč od vášho tenantu. Ivanti aj Click ukazujú, že oprava u dodávateľa ho nevráti. Po druhé, cudzí kód sa spustí bez účtu a bez schválenia len preto, že kanál vyzerá dôveryhodne: zavretá žiadosť v automatizácii, rebríček skillov, recruiter s úlohou. Po tretie, falošný pohovor sa objavuje tretíkrát za štyri týždne. A po štvrté, treba rozlišovať, kto ukazuje artefakt a kto len hovorí AI: StepSecurity ukazuje logy, Microsoft zatiaľ len podozrenie.
+Po prvé, oprava nestačí. Trellix, Ivanti aj ScyllaDB ukazujú, že treba hľadať, čo útočník už stihol, a zrušiť poverenia tam, kde ich niekto stále uznáva. Po druhé, výrobcovia vedia o zneužití, ale nehovoria kto, koľko ani ako. Po tretie, vstupom nebol perimeter, ale nenápadný nástroj: interný analytický systém, validátor, release pipeline. A po štvrté, treba rozlišovať, kto ukazuje artefakt a kto len hovorí AI.
 
 Plná verzia s odkazmi je v samostatnom súbore.
