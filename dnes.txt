@@ -1,43 +1,51 @@
-Security prehľad na piatok, dvadsiateho piateho decembra, na Boží hod vianočný.
+Security prehľad na sobotu, dvadsiateho šiesteho decembra.
 
-Hneď na úvod dve poznámky. Prvá: dnes sa mi nepodarilo načítať titulné stránky väčšiny bežných zdrojov, takže prehľad stojí na jednotlivých článkoch, ktoré som našiel vyhľadávaním. Pri každej veci, kde je detail tenký, to poviem. Druhá: autor tohto prehľadu je model od Anthropic, a dve položky sa Anthropic týkajú, takže ber to s týmto vedomím.
+Hneď na úvod dve poznámky. Prvá: dnes sa mi nepodarilo načítať titulné stránky The Hacker News ani Security Affairs, takže prehľad stojí na jednotlivých článkoch, ktoré som našiel vyhľadávaním. Druhá: autor tohto prehľadu je model od Anthropic a dve položky sa Anthropic priamo týkajú. Ber ich s týmto vedomím.
 
-Začnem tým, čo môže vyžadovať akciu dnes.
+Začnem tým, čo môže vyžadovať akciu v priebehu pár dní.
 
-ServiceNow. Výrobca potvrdil, že kritickú chybu v platforme ServiceNow AI Platform sa podarilo zneužiť ešte pred opravou. Firma hovorí o obmedzenom zneužití a dotknutých zákazníkov kontaktovala priamo. Neprihlásený útočník môže obísť ochranu skriptového sandboxu a spustiť vlastný kód. Hodnotenie je deväť celých tri. Hostované inštancie firma opravila sama. Kto prevádzkuje vlastnú inštaláciu, musí aktualizovať sám, a obchádzka neexistuje. Podľa včerajšieho prehľadu má americká agentúra CISA termín práve dnes, ten som dnes na jej stránke sám neoveril. Kto to zneužíva a koľko zákazníkov je zasiahnutých, nevedno. A aktualizácia nestačí, treba hľadať aj nové účty a integrácie.
+PaperCut. To je softvér na správu tlače, ktorý beží v školách a firmách. Výrobca hovorí, že vie o cielenom zneužívaní serverov, ktoré sú dostupné z internetu. Opravu pre verzie dvadsaťšesť bodka nula bodka osem a dvadsaťpäť bodka nula bodka pätnásť vydá v pondelok večer o jedenástej hodine univerzálneho času, teda v noci na utorok dvadsiateho deviateho. A už teraz radí servery z internetu odpojiť a rezervovať si okno na údržbu. Reverzný proxy ani zmena portu podľa neho nepomôžu. Vzdialený prístup len cez VPN. Staršie verzie, dvadsaťštyri a nižšie, sa opraviť nedajú, tie treba najprv povýšiť. Výrobca tvrdí, že o chybách sa dozvedel aj od bezpečnostného laboratória Anthropic. To je jeho tvrdenie. Čísla chýb ani hodnotenia zatiaľ nie sú. Advisory som nečítal, vychádzam z článku, ktorý ho cituje.
 
-Teraz ďalšie zraniteľnosti.
+Ďalej dve chyby s termínom americkej agentúry CISA práve dnes. Quantum CatDV Server: neprihlásený útočník si môže vytvoriť administrátorský účet. Výrobca sám potvrdil zneužitie pri incidente u jedného zákazníka a podľa neho útočníci cez tieto účty zapisovali súbory na server. Oprava je vo verzii desať bodka osem bodka jedna. A Movable Type: pri jednej z chýb japonský CERT potvrdil útoky v praxi. Opravy sú vo verziách deväť bodka tri bodka tri, deväť bodka nula bodka trinásť a osem bodka osem bodka deväť.
 
-SonicWall opravil chybu v správcovskej konzole zariadení SMA tisíc. Obídenie overenia, hodnotenie deväť celých osem. Firma hovorí len o podozrení na pokusy o zneužitie a žiadny kompromis nepotvrdila. Verejný ukážkový kód sa objavil na GitHube a ten môže byť aj podvrhnutý. Chybu našiel výskumník z Anthropic.
+Teraz zraniteľnosti na telefóne.
 
-Quantum CatDV Server, systém, ktorý podľa mojich vedomostí slúži na správu mediálnych archívov. Neprihlásený útočník si môže vytvoriť administrátorský účet. Hodnotenie deväť celých jedna. Výrobca sám uviedol, že chyba bola použitá pri incidente u jedného zákazníka. Podľa titulku Security Affairs ju CISA pridala do zoznamu zneužívaných chýb, ten článok som však nečítal.
-
-Google Messages. Výskumník tvrdí, že našiel reťaz, ktorá dokáže spustiť kód v aplikácii bez jediného kliknutia, len cez prílohu v správe RCS. Využíva chybu pri ukladaní príloh, podvrhnuté konfiguračné súbory a vstavaný interpreter pri kontrole spamu. Je to jeho opis, nie potvrdenie Googlu. Google podľa neho po nahlásení odstránil jednu časť reťaze, ale výskumník hovorí, že ďalšie chyby ostávajú aj v súčasných verziách. Google sa na zázname nevyjadril. Zneužívanie nikto nehlási, ukážkový kód je zatiaľ súkromný. Oprava ide cez bežnú aktualizáciu aplikácie.
-
-A ešte rozšírenie JCTables pre Joomlu, hodnotenie desať z desiatich. Spoločnosť VulnCheck zaznamenala vo svojich senzoroch pokusy o zneužitie. Pokus na pasci ale neznamená napadnutý skutočný web.
+Apple vydal verziu dvadsaťsedem bodka tri bodka jedna. Jedna z opráv sa týka zálohovania. Apple sám hovorí, že vie o hlásení zneužitia v mimoriadne sofistikovanom útoku proti vybraným ľuďom. Objaviteľmi sú výskumníčka z OpenAI a výskumník z Citizen Lab. Kto to zneužíva, nevedno a zdroje sa rozchádzajú, či ide o špionážny softvér. Termín CISA pre ňu uplynul včera. Ďalšia oprava rieši overovanie certifikátov, ktoré mohlo umožniť zachytávanie prevádzky na nepriateľskej Wi-Fi. A výskumníci tvrdia, že iPhone aj po oprave stále prezrádza svoje DNS nastavenia, aj keď je zapnutý Private Relay. To je ich tvrdenie.
 
 Teraz incidenty.
 
-Singapur. Skupina NHG Health potvrdila únik z externého systému na komunikáciu s pacientmi. Približne milión sto tisíc ľudí. Mená, kontakty, čísla preukazov a kódy chronických ochorení. Zdravotné záznamy a platobné údaje podľa nich uniknúť nemali. Dôležitý je čas. K prístupu došlo trikrát v auguste a septembri, odhalený bol až dvadsiateho druhého decembra. Vstupom mala byť slabina v službe dodávateľa na prieskumy spokojnosti. Minister zdravotníctva povedal, že nenašli dôkaz o stiahnutí dát a nikto nežiadal výkupné. Naznačil aj útok s pomocou nástrojov umelej inteligencie. To je jeho dohad, nie zistenie.
+Coinbase. Firma potvrdila, že na Boží hod ráno útočníci využili chybu pri spracovaní vkladov a odniesli firemné peniaze. Firma hovorí o malej sume a tvrdí, že peniaze zákazníkov sa to netýka. Analytici na blockchaine ale sledujú výbery za približne osemdesiatpäť miliónov dolárov. Coinbase to nepotvrdila. Rozpor medzi slovom malá suma a číslom osemdesiatpäť miliónov sa dá časom overiť, pohyby na blockchaine sú verejné.
 
-Francúzsko. Za štyri dni pred Vianocami oznámilo únik päť firiem. Fnac Darty potvrdila, že útočník využil chybu v aplikácii a stiahol mená, e-maily a adresy zákazníkov. Banka a heslá podľa firmy nie sú dotknuté. Nepovedala ani dátum, ani počet ľudí. K tomu E Leclerc, Eurostar cez dodávateľa, Ikea cez poskytovateľa recenzií a futbalový klub PSG, kde incident zistili koncom novembra a fanúšikov upozornili skoro po mesiaci. Žiadna z firiem neuviedla počet postihnutých. Slovenský ani český únik som dnes nenašiel.
+Nexi, veľká talianska platobná skupina. Útok zistila desiateho decembra, verejne oznámila až dnes. Hovorí o nepatrnom zlomku kariet, v obmedzenom počte prípadov aj s bezpečnostným kódom CVV. Počet nezverejnila. Pritom podľa článku spravuje okolo stoštyridsať miliónov kariet.
 
-Click, platforma na marketingovú automatizáciu, sa dostala do včerajšieho príbehu o cudzích tajomstvách v Microsoft tenantoch. Firma platformu vypla a vyzvala zákazníkov, aby tajomstvá zrušili. Výskumníci z Huntress tvrdia, že videli zneužitie v osemnástich tenantoch, ktoré sledujú. Ako sa útočník k tajomstvám dostal, nie je známe.
+KFC Japonsko. Až sedemnásť celých štyridsaťpäť milióna členov aplikácie, ktorých údaje mohli uniknúť. Vstupom bola cloudová analytická služba externého dodávateľa. Medzi údajmi je aj číslo vernostnej karty KFC a jej PIN. Pozor: sedemnásť celých štyridsaťpäť milióna je horná hranica, nie potvrdený počet. Ako sa útočník dostal dnu, firma neuviedla.
 
-Teraz regulácia.
+Podobne Konami: obchod Konami Style, až dva celé dvadsaťštyri milióna registrácií, platobné karty a heslá podľa firmy nie. Aj to je horná hranica.
 
-Hongkong navrhuje hlásiť úniky osobných údajov do štyridsiatich ôsmich hodín, s pokutou až osem miliónov hongkonských dolárov. Je to zatiaľ len návrh vlády, nie zákon. Ako porovnanie, GDPR dáva sedemdesiatdva hodín.
+A teraz niečo zo Slovenska a Česka. Fio banka. Podľa banky, ako ju prevzal list SME, prišlo asi tridsať klientov o približne pol milióna eur kvôli podvodným platbám. Útočník mal použiť verejne známe čísla transparentných účtov. Banka tvrdí, že útok zastavila a peniaze vracia. Mechanizmus ale nie je jasný a stránka agentúry, cez ktorú som správu čítal, mala zvláštne označenie komerčnej prezentácie. Pôvodný článok som nečítal, takže to ber opatrne.
 
-Dve veci sú tenké. Phishingová súprava Hostile Harbor má podľa jedného prehľadu takmer tri tisíce úspešných prihlásení a vie si zaregistrovať vlastný autentifikátor za osemnásť sekúnd. Je to jedna veta zo zhrnutia, pôvodný výskum som nenašiel. Podobne meranie, že agenti umelej inteligencie splnili o dvadsaťjeden percent menej cieľov, keď dostali návnady. Metodiku nepoznám.
+Teraz právo a regulácia.
+
+Amsterdamský súd zakázal predaj okuliarov Meta Ray-Ban v Holandsku. Súd uznal za dostatočne pravdepodobné, že okuliare slúžia na nenápadné nahrávanie iných ľudí. Je to teda rozhodnutie na úrovni pravdepodobnosti, nie dôkaz o konkrétnom zneužití. Meta musí prestať aj používať nahrávky Holanďanov na trénovanie umelej inteligencie. Pokuta môže byť sto tisíc eur denne od osemnásteho januára. Meta sa odvolá.
+
+A v USA zverejnili obžalobu na dvoch Francúzov spojených so skupinou ShinyHunters. Ide o obvinenia, nie o rozsudok.
+
+Nakoniec umelá inteligencia.
+
+Hunt.io zverejnil nálezy z odhalených serverov útočníka, ktorý nasadzoval AI agentov proti viac než stotridsiatim obranným a leteckým organizáciám. Zaujímavé je, čo sa dá a čo nedá potvrdiť. Útočníkova vlastná správa tvrdí admin prístup k stotridsiatim ôsmim serverom. To je tvrdenie útočníka. A z viac ako šesťtisíc zásahov len tristoosemdesiatšesť súvisí s konkrétnou zraniteľnosťou. Hunt nepripisuje operáciu žiadnemu štátu.
+
+Anthropic zase tvrdí, že jeho skener open-source kódu pomohol opraviť vyše dvadsaťjedentisíc zraniteľností. Všetky čísla sú z jeho vlastnej správy, nezávisle overené nie sú. Anthropic sám upozorňuje, že zapojení správcovia sú ochotnejší opravovať.
 
 Teraz vzory.
 
-Po prvé, medzi vstupom a odhalením prejdú týždne až mesiace. Singapur tri mesiace, PSG skoro mesiac. A práve dátum v oznámeniach najčastejšie chýba.
+Po prvé, horné hranice namiesto počtov. KFC, Konami, Nexi aj Coinbase: máme strop alebo slovo ako malá suma, ale nie počet obetí.
 
-Po druhé, vstupom je tretia strana. Dodávateľ prieskumov, poskytovateľ recenzií, aplikácia dopravcu, tajomstvá zákazníkov.
+Po druhé, platobná vrstva. Nexi, Coinbase, Fio, KFC: miesto, kde sa overuje a presúva hodnota.
 
-Po tretie, oprava nestačí. ServiceNow, CatDV aj Click ukazujú, že zneužitie často nastalo skôr, ako sa zákazník dozvedel.
+Po tretie, rýchlosť oznámenia. Konami deň po vlámaní, Nexi až po dvoch týždňoch.
 
-Po štvrté, pokus nie je kompromitácia. Senzory a ukážkové kódy merajú záujem útočníkov, nie obete.
+Po štvrté, výrobca radí vypnúť skôr, než oprava vyjde. PaperCut aj CatDV.
+
+A po piate, čísla o umelej inteligencii dnes prichádzajú od strán, ktoré z nich profitujú alebo ich ovládajú. Rozlišuj artefakt od tvrdenia.
 
 Plná verzia s odkazmi je v samostatnom súbore.
