@@ -1,51 +1,47 @@
-Security prehľad na sobotu, dvadsiateho šiesteho decembra.
+Security prehľad na nedeľu, dvadsiateho siedmeho decembra.
 
-Hneď na úvod dve poznámky. Prvá: dnes sa mi nepodarilo načítať titulné stránky The Hacker News ani Security Affairs, takže prehľad stojí na jednotlivých článkoch, ktoré som našiel vyhľadávaním. Druhá: autor tohto prehľadu je model od Anthropic a dve položky sa Anthropic priamo týkajú. Ber ich s týmto vedomím.
+Hneď na úvod dve poznámky. Prvá: dnes sa mi nepodarilo načítať titulné stránky väčšiny bežných zdrojov, takže prehľad stojí na jednotlivých článkoch, ktoré som našiel. Pri každej veci, kde je detail tenký, to poviem. Druhá: autor tohto prehľadu je model od Anthropic a jedna dnešná položka sa Anthropic priamo týka, takže ju ber s týmto vedomím. Veci, ktoré som už opisoval v posledných dňoch, dnes len dopĺňam.
 
-Začnem tým, čo môže vyžadovať akciu v priebehu pár dní.
+Začnem tým, čo môže vyžadovať akciu v priebehu pár hodín.
 
-PaperCut. To je softvér na správu tlače, ktorý beží v školách a firmách. Výrobca hovorí, že vie o cielenom zneužívaní serverov, ktoré sú dostupné z internetu. Opravu pre verzie dvadsaťšesť bodka nula bodka osem a dvadsaťpäť bodka nula bodka pätnásť vydá v pondelok večer o jedenástej hodine univerzálneho času, teda v noci na utorok dvadsiateho deviateho. A už teraz radí servery z internetu odpojiť a rezervovať si okno na údržbu. Reverzný proxy ani zmena portu podľa neho nepomôžu. Vzdialený prístup len cez VPN. Staršie verzie, dvadsaťštyri a nižšie, sa opraviť nedajú, tie treba najprv povýšiť. Výrobca tvrdí, že o chybách sa dozvedel aj od bezpečnostného laboratória Anthropic. To je jeho tvrdenie. Čísla chýb ani hodnotenia zatiaľ nie sú. Advisory som nečítal, vychádzam z článku, ktorý ho cituje.
+PaperCut. To je softvér na správu tlače, ktorý beží v školách a firmách. Výrobca vo svojom oznámení píše, že vie o cielenom zneužívaní serverov dostupných z internetu. Opravu vydá v pondelok o jedenástej večer univerzálneho času, teda o polnoci slovenského času na utorok. Dovtedy radí servery z internetu stiahnuť. Zmena portu ani samotný reverzný proxy podľa neho nestačia, vzdialený prístup len cez VPN. Zverejnil aj stopy kompromitácie, napríklad neznáme administrátorské účty alebo upravený záznamový súbor. Čísla chýb zatiaľ nie sú. A teraz fakt od tvrdenia. Výrobca hovorí o útokoch vytvorených umelou inteligenciou a že sa o veci dozvedel aj od bezpečnostného laboratória Anthropic. To je jeho opis, nezávisle to nikto nepotvrdil. Kto má takýto server vystavený, mal by ho stiahnuť dnes, nie v utorok.
 
-Ďalej dve chyby s termínom americkej agentúry CISA práve dnes. Quantum CatDV Server: neprihlásený útočník si môže vytvoriť administrátorský účet. Výrobca sám potvrdil zneužitie pri incidente u jedného zákazníka a podľa neho útočníci cez tieto účty zapisovali súbory na server. Oprava je vo verzii desať bodka osem bodka jedna. A Movable Type: pri jednej z chýb japonský CERT potvrdil útoky v praxi. Opravy sú vo verziách deväť bodka tri bodka tri, deväť bodka nula bodka trinásť a osem bodka osem bodka deväť.
+Teraz Slovensko a Česko.
 
-Teraz zraniteľnosti na telefóne.
+Fio banka. V pondelok dvadsiateho prvého decembra útočník podľa banky využil verejne známe čísla transparentných účtov a vyviedol peniaze približne od tridsiatich klientov. Škoda je asi pol milióna eur. Toto potvrdila banka: útok zastavila, služby boli asi tridsať minút obmedzené, peniaze vracia v plnom rozsahu a zatiaľ nič nenaznačuje únik údajov z jej systémov. Klientove tvrdenia, že mu zmizlo desaťtisíc eur z firemného účtu a skončilo v Litve, alebo že išlo aj o prevody po sto tisíc eur, banka nepotvrdila. A najdôležitejšie: ako sa útočník k platbám dostal, nikto nepovedal. Veta verejne známe čísla účtov nie je popis útoku.
 
-Apple vydal verziu dvadsaťsedem bodka tri bodka jedna. Jedna z opráv sa týka zálohovania. Apple sám hovorí, že vie o hlásení zneužitia v mimoriadne sofistikovanom útoku proti vybraným ľuďom. Objaviteľmi sú výskumníčka z OpenAI a výskumník z Citizen Lab. Kto to zneužíva, nevedno a zdroje sa rozchádzajú, či ide o špionážny softvér. Termín CISA pre ňu uplynul včera. Ďalšia oprava rieši overovanie certifikátov, ktoré mohlo umožniť zachytávanie prevádzky na nepriateľskej Wi-Fi. A výskumníci tvrdia, že iPhone aj po oprave stále prezrádza svoje DNS nastavenia, aj keď je zapnutý Private Relay. To je ich tvrdenie.
+Internetový obchod Muziker oznámil, že sedemnásteho decembra mal neznámy útočník prístup k časti údajov zákazníkov. Počet nezverejnil. Podľa firmy nie sú dotknuté platobné karty. Všetkých zákazníkov odhlásila a varuje pred falošnými správami o doplatku za doručenie, ktoré môžu obsahovať správne údaje o objednávke. Práve takáto správa je pred sviatkami mimoriadne presvedčivá.
+
+A preventívne odstávky. Portál slovensko.sk bol od dvadsiateho štvrtého do dvadsiateho šiesteho preventívne nedostupný, ministerstvo zdravotníctva obmedzilo vonkajší prístup k časti svojich systémov do polnoci na pondelok a znova od konca decembra do štvrtého januára. Zdravotná starostlivosť podľa ministerstva ovplyvnená nie je. Minister vnútra hovorí, že Slovensko denne čelí desiatkam až stovkám útokov, ale nepovedal, ako ich počíta. Vypnúť to, čo nemusí byť vonku, je rozumné. Číslo je však vyhlásenie, nie meranie.
+
+Teraz zraniteľnosti.
+
+Google pri audite balíkov Debianu našiel zadné vrátka v programe Anacron, ktorý plánuje úlohy. Ukryté boli v zmene, ktorá sa tvárila ako oprava chyby. Ak lokálny používateľ zapíše do predvídateľne pomenovaného súboru v priečinku tmp správny obsah, program ho spustí ako root. Dotknuté sú verzie od dva bodka tri pomlčka štyridsaťšesť po päťdesiattri. Stabilný Debian trinásť ide na staršej verzii a dotknutý nie je. Podľa článku je dotknuté Ubuntu dvadsaťšesť desať aj Kali. Zneužitie sa nehlási a čo malo byť záťažou, Google nenašiel. Zmenu podal niekto pod menom Henri P, ktorý poslal aj hlásenie, aj kód. Či išlo o zámer a kto to je, zdroj neuvádza. Princíp je podobný ako pri xz, nie rovnaký: nevlámal sa nikto na server, zmena prešla bežným procesom.
+
+Linux jadro. Výskumník zverejnil verejný ukážkový kód na vzdialený root cez TCP, reťazením dvoch starých chýb. Pozor na rozsah. Test bežal na veľmi starom jadre štyri bodka dvanásť v dvojjadrovom virtuáli a závisí od načasovania. Zneužívanie sa nehlási a pre hlavnú chybu zatiaľ nie je číslo. Netvrdím, že to ohrozuje všetky systémy. Je to dôvod sledovať aktualizácie jadra, nie dôvod na paniku.
 
 Teraz incidenty.
 
-Coinbase. Firma potvrdila, že na Boží hod ráno útočníci využili chybu pri spracovaní vkladov a odniesli firemné peniaze. Firma hovorí o malej sume a tvrdí, že peniaze zákazníkov sa to netýka. Analytici na blockchaine ale sledujú výbery za približne osemdesiatpäť miliónov dolárov. Coinbase to nepotvrdila. Rozpor medzi slovom malá suma a číslom osemdesiatpäť miliónov sa dá časom overiť, pohyby na blockchaine sú verejné.
+Francúzske ministerstvo vnútra. Podľa ministra útočníci získali prístup do niektorých pracovných schránok, vytiahli z nich prístupové kódy a tými sa dostali k policajným súborom, medzi nimi k registru hľadaných osôb. Minister hovorí, že mohlo byť odcudzených niekoľko desiatok súborov. Skupina bez dôkazu tvrdí, že má údaje viac ako šestnásť miliónov ľudí. Minister to odmietol. Príčinu nazval nedbanlivosťou, čo je rámovanie viny na zamestnancoch, nie vysvetlenie. Pozor, dátumy v zdroji si protirečia.
 
-Nexi, veľká talianska platobná skupina. Útok zistila desiateho decembra, verejne oznámila až dnes. Hovorí o nepatrnom zlomku kariet, v obmedzenom počte prípadov aj s bezpečnostným kódom CVV. Počet nezverejnila. Pritom podľa článku spravuje okolo stoštyridsať miliónov kariet.
+USPS, americká pošta. Pošta potvrdila incident, tvrdí, že je obmedzený a že nič nenaznačuje rozsiahly útok. Neprezradila, či sa údaje ukradli. Skupina The Cabal tvrdí, že má tisíce prihlasovacích údajov, z toho asi päťtisíc sedemsto s heslami v čistom texte. To je tvrdenie vyděračov.
 
-KFC Japonsko. Až sedemnásť celých štyridsaťpäť milióna členov aplikácie, ktorých údaje mohli uniknúť. Vstupom bola cloudová analytická služba externého dodávateľa. Medzi údajmi je aj číslo vernostnej karty KFC a jej PIN. Pozor: sedemnásť celých štyridsaťpäť milióna je horná hranica, nie potvrdený počet. Ako sa útočník dostal dnu, firma neuviedla.
+Teraz umelá inteligencia.
 
-Podobne Konami: obchod Konami Style, až dva celé dvadsaťštyri milióna registrácií, platobné karty a heslá podľa firmy nie. Aj to je horná hranica.
+Čínske platobné firmy. Viac než päťdesiat spoločností malo byť zasiahnutých, píše Caixin. Zdrojom sú ale anonymné zdroje z odvetvia a nie sú žiadne verejné stopy. Mechanizmus má byť taký, že útočníci vošli cez podnikové systémy, upravili kód a cez priame pripojenie na banku vydali podvodné príkazy. Group-IB zvlášť hovorí o prienikoch s pomocou umelej inteligencie proti päťdesiatim štyrom finančným organizáciám vo svete. Či ide o tých istých aktérov, nie je známe.
 
-A teraz niečo zo Slovenska a Česka. Fio banka. Podľa banky, ako ju prevzal list SME, prišlo asi tridsať klientov o približne pol milióna eur kvôli podvodným platbám. Útočník mal použiť verejne známe čísla transparentných účtov. Banka tvrdí, že útok zastavila a peniaze vracia. Mechanizmus ale nie je jasný a stránka agentúry, cez ktorú som správu čítal, mala zvláštne označenie komerčnej prezentácie. Pôvodný článok som nečítal, takže to ber opatrne.
-
-Teraz právo a regulácia.
-
-Amsterdamský súd zakázal predaj okuliarov Meta Ray-Ban v Holandsku. Súd uznal za dostatočne pravdepodobné, že okuliare slúžia na nenápadné nahrávanie iných ľudí. Je to teda rozhodnutie na úrovni pravdepodobnosti, nie dôkaz o konkrétnom zneužití. Meta musí prestať aj používať nahrávky Holanďanov na trénovanie umelej inteligencie. Pokuta môže byť sto tisíc eur denne od osemnásteho januára. Meta sa odvolá.
-
-A v USA zverejnili obžalobu na dvoch Francúzov spojených so skupinou ShinyHunters. Ide o obvinenia, nie o rozsudok.
-
-Nakoniec umelá inteligencia.
-
-Hunt.io zverejnil nálezy z odhalených serverov útočníka, ktorý nasadzoval AI agentov proti viac než stotridsiatim obranným a leteckým organizáciám. Zaujímavé je, čo sa dá a čo nedá potvrdiť. Útočníkova vlastná správa tvrdí admin prístup k stotridsiatim ôsmim serverom. To je tvrdenie útočníka. A z viac ako šesťtisíc zásahov len tristoosemdesiatšesť súvisí s konkrétnou zraniteľnosťou. Hunt nepripisuje operáciu žiadnemu štátu.
-
-Anthropic zase tvrdí, že jeho skener open-source kódu pomohol opraviť vyše dvadsaťjedentisíc zraniteľností. Všetky čísla sú z jeho vlastnej správy, nezávisle overené nie sú. Anthropic sám upozorňuje, že zapojení správcovia sú ochotnejší opravovať.
+A Hunt.io o útočníkovi, ktorý nasadzoval AI agentov proti viac ako stotridsiatim obranným a leteckým organizáciám. Našiel jeho odhalené servery a tie sú skutočný dôkaz. Ale čísla o úspechoch, ako admin prístup k stotridsiatim ôsmim serverom, pochádzajú z útočníkovho vlastného záznamu. Človek tam ešte stále rozhodoval a raz obišiel odmietnutie modelu. Pipeline používala klienta Claude Code, ale cez modely iných firiem. Hunt nenašiel dôkaz, že boli zapojené modely Claude.
 
 Teraz vzory.
 
-Po prvé, horné hranice namiesto počtov. KFC, Konami, Nexi aj Coinbase: máme strop alebo slovo ako malá suma, ale nie počet obetí.
+Po prvé, oprava nestačí a zneužitie predchádza oprave. PaperCut aj Trellix.
 
-Po druhé, platobná vrstva. Nexi, Coinbase, Fio, KFC: miesto, kde sa overuje a presúva hodnota.
+Po druhé, sviatok ako okno. Výrobca PaperCutu sám píše o načasovaní na obdobie s malou obsadenosťou. Obranou bolo preventívne vypnutie systémov, pri ktorom nikto nezverejnil konkrétny dôkaz hrozby.
 
-Po tretie, rýchlosť oznámenia. Konami deň po vlámaní, Nexi až po dvoch týždňoch.
+Po tretie, vstupom nie je exploit, ale platné poverenie. Kódy zo schránok vo Francúzsku, a zadné vrátka v Anacrone, ktoré prešli bežným procesom.
 
-Po štvrté, výrobca radí vypnúť skôr, než oprava vyjde. PaperCut aj CatDV.
+Po štvrté, platobná vrstva. Fio, čínske platobné firmy, a z minulých dní Nexi a Coinbase.
 
-A po piate, čísla o umelej inteligencii dnes prichádzajú od strán, ktoré z nich profitujú alebo ich ovládajú. Rozlišuj artefakt od tvrdenia.
+A po piate, čísla o umelej inteligencii majú rôznu silu: artefakty od Hunt.io, vyhlásenie výrobcu pri PaperCute, anonymné zdroje v Číne, a minister bez metodiky. Rozlišuj artefakt od tvrdenia.
 
 Plná verzia s odkazmi je v samostatnom súbore.
