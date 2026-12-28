@@ -1,47 +1,39 @@
-Security prehľad na nedeľu, dvadsiateho siedmeho decembra.
+Security prehľad na pondelok, dvadsiateho ôsmeho decembra.
 
-Hneď na úvod dve poznámky. Prvá: dnes sa mi nepodarilo načítať titulné stránky väčšiny bežných zdrojov, takže prehľad stojí na jednotlivých článkoch, ktoré som našiel. Pri každej veci, kde je detail tenký, to poviem. Druhá: autor tohto prehľadu je model od Anthropic a jedna dnešná položka sa Anthropic priamo týka, takže ju ber s týmto vedomím. Veci, ktoré som už opisoval v posledných dňoch, dnes len dopĺňam.
+Dve poznámky na úvod. Dnes sa mi nepodarilo načítať titulné stránky väčšiny bežných zdrojov, takže prehľad stojí na jednotlivých článkoch, ktoré som našiel. Pri každej veci, kde je detail tenký, to poviem. A autor tohto prehľadu je model od Anthropic, takže jednu dnešnú položku ber s týmto vedomím. Veci, ktoré som opisoval včera, dnes len dopĺňam.
 
-Začnem tým, čo môže vyžadovať akciu v priebehu pár hodín.
+Začnem tým, čo má termín dnes večer.
 
-PaperCut. To je softvér na správu tlače, ktorý beží v školách a firmách. Výrobca vo svojom oznámení píše, že vie o cielenom zneužívaní serverov dostupných z internetu. Opravu vydá v pondelok o jedenástej večer univerzálneho času, teda o polnoci slovenského času na utorok. Dovtedy radí servery z internetu stiahnuť. Zmena portu ani samotný reverzný proxy podľa neho nestačia, vzdialený prístup len cez VPN. Zverejnil aj stopy kompromitácie, napríklad neznáme administrátorské účty alebo upravený záznamový súbor. Čísla chýb zatiaľ nie sú. A teraz fakt od tvrdenia. Výrobca hovorí o útokoch vytvorených umelou inteligenciou a že sa o veci dozvedel aj od bezpečnostného laboratória Anthropic. To je jeho opis, nezávisle to nikto nepotvrdil. Kto má takýto server vystavený, mal by ho stiahnuť dnes, nie v utorok.
+PaperCut. Oprava pre servery NG a MF vychádza dnes o jedenástej večer univerzálneho času, teda u nás o polnoci, v noci na utorok. Skoršia oprava neexistuje. Výrobca potvrdzuje cielené zneužívanie serverov dostupných z internetu a radí ich do vydania opravy stiahnuť z internetu. Vzdialený prístup len cez VPN. Zmena portu nepomôže. Tvrdenie, že ide o útoky generované umelou inteligenciou, je tvrdenie výrobcu, technické dôkazy zverejnené nie sú. A pripomínam, že výrobca spomína aj bezpečnostné laboratórium Anthropic. Otázka na dnes: vie niekto vo firme, či má tlačový server vystavený do internetu?
 
-Teraz Slovensko a Česko.
+Teraz identita a dodávatelia.
 
-Fio banka. V pondelok dvadsiateho prvého decembra útočník podľa banky využil verejne známe čísla transparentných účtov a vyviedol peniaze približne od tridsiatich klientov. Škoda je asi pol milióna eur. Toto potvrdila banka: útok zastavila, služby boli asi tridsať minút obmedzené, peniaze vracia v plnom rozsahu a zatiaľ nič nenaznačuje únik údajov z jej systémov. Klientove tvrdenia, že mu zmizlo desaťtisíc eur z firemného účtu a skončilo v Litve, alebo že išlo aj o prevody po sto tisíc eur, banka nepotvrdila. A najdôležitejšie: ako sa útočník k platbám dostal, nikto nepovedal. Veta verejne známe čísla účtov nie je popis útoku.
+Ivanti. Firma pozastavila všetky svoje cloudové prostredia pre správu IT služieb. Prvá podozrivá aktivita bola sedemnásteho decembra, vypnutie všetkého prišlo dvadsiateho prvého. Podľa Ivanti sa útočníci dostali do databázy, kde služba ukladá integračné poverenia zákazníkov, asi tridsať druhov. Ivanti teraz hovorí, že všetko, čo zákazníci so službou zdieľali, treba považovať za kompromitované a vymeniť. Microsoft potvrdzuje, že od devätnásteho decembra sleduje kampaň, ktorá takéto aplikačné poverenia používala na prístup do Microsoft Graph a do poštových schránok. Microsoft hodnotí, že útočníci použili automatizovaný agentný rámec. Ivanti hovorí o nástrojoch s umelou inteligenciou, ale dôkazy nezverejnilo. A čísla si odporujú: jeden zdroj hovorí o hŕstke dotknutých zákazníkov, iný o stovkách pokusov. Kedy sa služba vráti, nevieme.
 
-Internetový obchod Muziker oznámil, že sedemnásteho decembra mal neznámy útočník prístup k časti údajov zákazníkov. Počet nezverejnil. Podľa firmy nie sú dotknuté platobné karty. Všetkých zákazníkov odhlásila a varuje pred falošnými správami o doplatku za doručenie, ktoré môžu obsahovať správne údaje o objednávke. Práve takáto správa je pred sviatkami mimoriadne presvedčivá.
+Prečo to záleží? Integrácia sa prihlasuje ako aplikácia s vlastným tajomstvom. Bez hesla, bez druhého faktora, bez človeka, ktorého by niečo upozornilo. Vie vaša firma spočítať, koľko takýchto poverení má vonku?
 
-A preventívne odstávky. Portál slovensko.sk bol od dvadsiateho štvrtého do dvadsiateho šiesteho preventívne nedostupný, ministerstvo zdravotníctva obmedzilo vonkajší prístup k časti svojich systémov do polnoci na pondelok a znova od konca decembra do štvrtého januára. Zdravotná starostlivosť podľa ministerstva ovplyvnená nie je. Minister vnútra hovorí, že Slovensko denne čelí desiatkam až stovkám útokov, ale nepovedal, ako ich počíta. Vypnúť to, čo nemusí byť vonku, je rozumné. Číslo je však vyhlásenie, nie meranie.
+Podobný príbeh, iný vstup: OnePassword. Firma zverejnila, ako to vlastne začalo. Falošný recruiter oslovil vývojára na LinkedIne s ponukou práce v európskej fintech firme a s úlohou programovania naživo. Štrnásteho novembra si vývojár stiahol repozitár na osobný počítač. Cez neho sa útočník dostal na pracovné zariadenie s Linuxom, ktoré malo len čiastočnú bezpečnostnú výbavu, ukradol token pre GitHub, obišiel schvaľovanie vydania a nasadil škodlivú verziu do produkcie. Podľa firmy odišli mená, e-maily a interné metadáta z amerického prostredia, trezory nie. Počet zákazníkov firma neuvádza. OnePassword teraz prestáva interne používať Linuxové zariadenia.
 
-Teraz zraniteľnosti.
+Teraz incidenty a úniky.
 
-Google pri audite balíkov Debianu našiel zadné vrátka v programe Anacron, ktorý plánuje úlohy. Ukryté boli v zmene, ktorá sa tvárila ako oprava chyby. Ak lokálny používateľ zapíše do predvídateľne pomenovaného súboru v priečinku tmp správny obsah, program ho spustí ako root. Dotknuté sú verzie od dva bodka tri pomlčka štyridsaťšesť po päťdesiattri. Stabilný Debian trinásť ide na staršej verzii a dotknutý nie je. Podľa článku je dotknuté Ubuntu dvadsaťšesť desať aj Kali. Zneužitie sa nehlási a čo malo byť záťažou, Google nenašiel. Zmenu podal niekto pod menom Henri P, ktorý poslal aj hlásenie, aj kód. Či išlo o zámer a kto to je, zdroj neuvádza. Princíp je podobný ako pri xz, nie rovnaký: nevlámal sa nikto na server, zmena prešla bežným procesom.
+Orlando Health, veľký americký zdravotnícky systém, dvadsaťosem nemocníc. Od dvadsiateho alebo dvadsiateho prvého decembra, zdroje sa v dátume rozchádzajú, vypnuté alebo nefunkčné systémy, papier a súkromné telefóny, nedostupný Epic. Dvadsiateho štvrtého decembra nemocnica prvýkrát verejne napísala, že bráni systémy proti nástroju Artex, ako ho sama označila, hacker nástroju s umelou inteligenciou. V sobotu verí, že útok je ohraničený. Pohotovosti ostali otvorené. Čo nemocnica nepotvrdila: skupina Vortex ju údajne uviedla na svojej stránke s asi jedenástimi gigabajtmi, na to sa odvolávajú hromadné žaloby. Nemocnica to nepotvrdila ani nevyvrátila a nepovedala, ako zistila, že išlo práve o Artex. Bezpečnostná firma z Orlanda tvrdí, že odrazila útoky Artexu proti sedemstopäťdesiatim používateľom. To je ale vyjadrenie dodávateľa ochrany, nie nezávislý nález.
 
-Linux jadro. Výskumník zverejnil verejný ukážkový kód na vzdialený root cez TCP, reťazením dvoch starých chýb. Pozor na rozsah. Test bežal na veľmi starom jadre štyri bodka dvanásť v dvojjadrovom virtuáli a závisí od načasovania. Zneužívanie sa nehlási a pre hlavnú chybu zatiaľ nie je číslo. Netvrdím, že to ohrozuje všetky systémy. Je to dôvod sledovať aktualizácie jadra, nie dôvod na paniku.
+Sompo Japan, poisťovňa. Až približne dvadsaťsedem a pol milióna záznamov. Únik nevznikol u poisťovne, ale u dodávateľa, ktorý prevádzkuje systém na dotazníky. Zaujímavá je časť s deväťstošesťdesiattisíc voľnými textovými odpoveďami, ktoré môžu obsahovať aj zdravotné údaje. Bankové účty ani karty podľa firmy dotknuté neboli. To, že údaje neboli zneužité, je zatiaľ len tvrdenie firmy.
 
-Teraz incidenty.
+Vodafone UK. Menej než dvadsaťpäťtisíc zákazníkov z asi tridsiatich miliónov. Prienik bol dvadsiateho druhého decembra, oznámenie prišlo až v nedeľu, dvadsiateho siedmeho. Technické detaily firma neuviedla a nik sa k útoku neprihlásil.
 
-Francúzske ministerstvo vnútra. Podľa ministra útočníci získali prístup do niektorých pracovných schránok, vytiahli z nich prístupové kódy a tými sa dostali k policajným súborom, medzi nimi k registru hľadaných osôb. Minister hovorí, že mohlo byť odcudzených niekoľko desiatok súborov. Skupina bez dôkazu tvrdí, že má údaje viac ako šestnásť miliónov ľudí. Minister to odmietol. Príčinu nazval nedbanlivosťou, čo je rámovanie viny na zamestnancoch, nie vysvetlenie. Pozor, dátumy v zdroji si protirečia.
+Teraz Slovensko a Česko. Dnes som nenašiel žiadny nový incident. Pripomínam len kalendár: obmedzený prístup k portálu Kategorizácia na ministerstve zdravotníctva platí do polnoci dnes a znova od tridsiateho prvého decembra do štvrtého januára.
 
-USPS, americká pošta. Pošta potvrdila incident, tvrdí, že je obmedzený a že nič nenaznačuje rozsiahly útok. Neprezradila, či sa údaje ukradli. Skupina The Cabal tvrdí, že má tisíce prihlasovacích údajov, z toho asi päťtisíc sedemsto s heslami v čistom texte. To je tvrdenie vyděračov.
+Na záver z regulácie jedna pripomienka. Povinnosť hlásiť zneužívané zraniteľnosti podľa európskeho nariadenia o kybernetickej odolnosti platí už od jedenásteho septembra. Prvé varovanie do dvadsiatich štyroch hodín. Plná aplikácia nariadenia príde až v decembri budúceho roka.
 
-Teraz umelá inteligencia.
+A teraz vzory, ktoré sa dnes opakujú.
 
-Čínske platobné firmy. Viac než päťdesiat spoločností malo byť zasiahnutých, píše Caixin. Zdrojom sú ale anonymné zdroje z odvetvia a nie sú žiadne verejné stopy. Mechanizmus má byť taký, že útočníci vošli cez podnikové systémy, upravili kód a cez priame pripojenie na banku vydali podvodné príkazy. Group-IB zvlášť hovorí o prienikoch s pomocou umelej inteligencie proti päťdesiatim štyrom finančným organizáciám vo svete. Či ide o tých istých aktérov, nie je známe.
+Prvý. Poverenie bez človeka. Ivanti aj OnePassword: token alebo tajomstvo, ktoré nemá heslo ani druhý faktor, a výmena pôvodného kľúča nestačí, ak si útočník už vytvoril vlastný prístup.
 
-A Hunt.io o útočníkovi, ktorý nasadzoval AI agentov proti viac ako stotridsiatim obranným a leteckým organizáciám. Našiel jeho odhalené servery a tie sú skutočný dôkaz. Ale čísla o úspechoch, ako admin prístup k stotridsiatim ôsmim serverom, pochádzajú z útočníkovho vlastného záznamu. Človek tam ešte stále rozhodoval a raz obišiel odmietnutie modelu. Pipeline používala klienta Claude Code, ale cez modely iných firiem. Hunt nenašiel dôkaz, že boli zapojené modely Claude.
+Druhý. Dodávateľ, ktorého zákazník nepozná. Sompo a dotazníky, Ivanti a integrácie. Čím menej človek vie o dodávateľovi, tým viac pozná jeho dôsledky.
 
-Teraz vzory.
+Tretí. Tvrdenie o umelej inteligencii s rôznou silou dôkazu. Orlando Health, Ivanti aj PaperCut hovoria o AI nástrojoch, ale zverejnených dôkazov je zatiaľ najmenej. Pýtajme sa, kto to tvrdí, čím to podložil a či je to pozorovanie, alebo odhad.
 
-Po prvé, oprava nestačí a zneužitie predchádza oprave. PaperCut aj Trellix.
+Štvrtý. Výpadok je dopad. Papier v nemocnici, služba, ktorá stojí bez záložného riešenia. Škoda sa meria dostupnosťou, nielen počtom ukradnutých záznamov.
 
-Po druhé, sviatok ako okno. Výrobca PaperCutu sám píše o načasovaní na obdobie s malou obsadenosťou. Obranou bolo preventívne vypnutie systémov, pri ktorom nikto nezverejnil konkrétny dôkaz hrozby.
-
-Po tretie, vstupom nie je exploit, ale platné poverenie. Kódy zo schránok vo Francúzsku, a zadné vrátka v Anacrone, ktoré prešli bežným procesom.
-
-Po štvrté, platobná vrstva. Fio, čínske platobné firmy, a z minulých dní Nexi a Coinbase.
-
-A po piate, čísla o umelej inteligencii majú rôznu silu: artefakty od Hunt.io, vyhlásenie výrobcu pri PaperCute, anonymné zdroje v Číne, a minister bez metodiky. Rozlišuj artefakt od tvrdenia.
-
-Plná verzia s odkazmi je v samostatnom súbore.
+To je dnešný prehľad. Plná verzia s odkazmi a podrobnosťami je v samostatnom súbore.
