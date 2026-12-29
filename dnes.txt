@@ -1,39 +1,43 @@
-Security prehľad na pondelok, dvadsiateho ôsmeho decembra.
+Security prehľad na utorok, dvadsiateho deviateho decembra.
 
-Dve poznámky na úvod. Dnes sa mi nepodarilo načítať titulné stránky väčšiny bežných zdrojov, takže prehľad stojí na jednotlivých článkoch, ktoré som našiel. Pri každej veci, kde je detail tenký, to poviem. A autor tohto prehľadu je model od Anthropic, takže jednu dnešnú položku ber s týmto vedomím. Veci, ktoré som opisoval včera, dnes len dopĺňam.
+Dve poznámky na úvod. Dnes sa mi nepodarilo načítať titulné stránky väčšiny bežných zdrojov, takže prehľad stojí na jednotlivých článkoch. Pri každej veci, kde je detail tenký, to poviem. A autor tohto prehľadu je model od Anthropic, čo sa týka najmä prvej témy.
 
-Začnem tým, čo má termín dnes večer.
+Začnem tým, čo sa týka dneška.
 
-PaperCut. Oprava pre servery NG a MF vychádza dnes o jedenástej večer univerzálneho času, teda u nás o polnoci, v noci na utorok. Skoršia oprava neexistuje. Výrobca potvrdzuje cielené zneužívanie serverov dostupných z internetu a radí ich do vydania opravy stiahnuť z internetu. Vzdialený prístup len cez VPN. Zmena portu nepomôže. Tvrdenie, že ide o útoky generované umelou inteligenciou, je tvrdenie výrobcu, technické dôkazy zverejnené nie sú. A pripomínam, že výrobca spomína aj bezpečnostné laboratórium Anthropic. Otázka na dnes: vie niekto vo firme, či má tlačový server vystavený do internetu?
+PaperCut. Oprava pre servery NG a MF mala vyjsť dnes o polnoci nášho času. Či naozaj vyšla, nepotvrdím, na stránke výrobcu som ju nenašiel. Výrobca potvrdzuje cielené zneužívanie serverov dostupných z internetu. Radí ich stiahnuť z internetu, vzdialený prístup len cez VPN, zmena portu ani samotný reverzný proxy nepomôže. Po oprave treba hľadať aj stopy: neznáme administrátorské účty, neznáme súbory v priečinku pre rozšírenia, upravený alebo chýbajúci log. Tvrdenie, že ide o útoky generované umelou inteligenciou, je tvrdenie výrobcu. Technické dôkazy nikto nezverejnil. Otázka na dnes: vie niekto vo firme alebo v škole, či má tlačový server vystavený do internetu?
 
-Teraz identita a dodávatelia.
+Ďalej Ivanti. Z včerajška dopĺňam len nové detaily. Firma vypla cloudovú službu pre správu IT dvadsiateho decembra. Ivanti teraz hovorí, že všetko, čo zákazníci so službou zdieľali, treba považovať za kompromitované. A čísla sa rozchádzajú: hŕstka zákazníkov s možným dopadom na dáta, ale stovky zákazníkov, ktorí hlásia pokusy o zneužitie ukradnutých tokenov. Microsoft kampaň sleduje od devätnásteho decembra a hodnotí, že išlo o agentický rámec. Praktická rada: po výmene tajomstiev treba skontrolovať logy prihlásení aplikácií od sedemnásteho decembra. A niektoré firmy držia tieto logy len sedem dní.
 
-Ivanti. Firma pozastavila všetky svoje cloudové prostredia pre správu IT služieb. Prvá podozrivá aktivita bola sedemnásteho decembra, vypnutie všetkého prišlo dvadsiateho prvého. Podľa Ivanti sa útočníci dostali do databázy, kde služba ukladá integračné poverenia zákazníkov, asi tridsať druhov. Ivanti teraz hovorí, že všetko, čo zákazníci so službou zdieľali, treba považovať za kompromitované a vymeniť. Microsoft potvrdzuje, že od devätnásteho decembra sleduje kampaň, ktorá takéto aplikačné poverenia používala na prístup do Microsoft Graph a do poštových schránok. Microsoft hodnotí, že útočníci použili automatizovaný agentný rámec. Ivanti hovorí o nástrojoch s umelou inteligenciou, ale dôkazy nezverejnilo. A čísla si odporujú: jeden zdroj hovorí o hŕstke dotknutých zákazníkov, iný o stovkách pokusov. Kedy sa služba vráti, nevieme.
+Teraz dodávateľský reťazec, a tu je dnes niečo nové.
 
-Prečo to záleží? Integrácia sa prihlasuje ako aplikácia s vlastným tajomstvom. Bez hesla, bez druhého faktora, bez človeka, ktorého by niečo upozornilo. Vie vaša firma spočítať, koľko takýchto poverení má vonku?
+Päť webov na sťahovanie hier a softvéru prevzal útočník, ktorý používal open-source rámec s AI agentmi. Výskumníci z Censysu našli na jeho serveri vyše troch tisíc súborov, vrátane záznamov práce agenta. To je zriedkavo silný dôkaz, lebo nejde o tvrdenie, ale o logy. Agent vymenil odkazy na sťahovanie za vlastný inštalátor, na jednom z webov na viac ako sto tisíc stránkach. Jediná stopa k pôvodu je, že operátor dával agentovi krátke pokyny po rusky. Skupinu ani krajinu nikto nemenuje.
 
-Podobný príbeh, iný vstup: OnePassword. Firma zverejnila, ako to vlastne začalo. Falošný recruiter oslovil vývojára na LinkedIne s ponukou práce v európskej fintech firme a s úlohou programovania naživo. Štrnásteho novembra si vývojár stiahol repozitár na osobný počítač. Cez neho sa útočník dostal na pracovné zariadenie s Linuxom, ktoré malo len čiastočnú bezpečnostnú výbavu, ukradol token pre GitHub, obišiel schvaľovanie vydania a nasadil škodlivú verziu do produkcie. Podľa firmy odišli mená, e-maily a interné metadáta z amerického prostredia, trezory nie. Počet zákazníkov firma neuvádza. OnePassword teraz prestáva interne používať Linuxové zariadenia.
+Podobný príbeh, iný web: EZTV, známy torrentový portál. Podľa TorrentFreaku z päťsto skontrolovaných záznamov takmer všetky smerovali na archív s programom na spustenie namiesto epizódy. Prevádzkovatelia sa zatiaľ nevyjadrili. Atribúcia je slabá: jeden server označila databáza ThreatFox ako ARTEX s istotou päťdesiat percent.
 
-Teraz incidenty a úniky.
+A tretí kúsok z tej istej skladačky: škodlivá verzia balíka pymilvus na PyPI, dvadsiateho druhého decembra, zhruba tridsať minút. Vydal ju vlastný proces projektu. Kradla premenné prostredia, SSH kľúče a prihlasovacie súbory AI agentov. Podľa výskumníkov dve chyby v kóde zabránili odoslaniu dát, ale to nie je záruka. Kto balík inštaloval v ten deň, má skontrolovať, čo sa nainštalovalo.
 
-Orlando Health, veľký americký zdravotnícky systém, dvadsaťosem nemocníc. Od dvadsiateho alebo dvadsiateho prvého decembra, zdroje sa v dátume rozchádzajú, vypnuté alebo nefunkčné systémy, papier a súkromné telefóny, nedostupný Epic. Dvadsiateho štvrtého decembra nemocnica prvýkrát verejne napísala, že bráni systémy proti nástroju Artex, ako ho sama označila, hacker nástroju s umelou inteligenciou. V sobotu verí, že útok je ohraničený. Pohotovosti ostali otvorené. Čo nemocnica nepotvrdila: skupina Vortex ju údajne uviedla na svojej stránke s asi jedenástimi gigabajtmi, na to sa odvolávajú hromadné žaloby. Nemocnica to nepotvrdila ani nevyvrátila a nepovedala, ako zistila, že išlo práve o Artex. Bezpečnostná firma z Orlanda tvrdí, že odrazila útoky Artexu proti sedemstopäťdesiatim používateľom. To je ale vyjadrenie dodávateľa ochrany, nie nezávislý nález.
+Teraz incidenty.
 
-Sompo Japan, poisťovňa. Až približne dvadsaťsedem a pol milióna záznamov. Únik nevznikol u poisťovne, ale u dodávateľa, ktorý prevádzkuje systém na dotazníky. Zaujímavá je časť s deväťstošesťdesiattisíc voľnými textovými odpoveďami, ktoré môžu obsahovať aj zdravotné údaje. Bankové účty ani karty podľa firmy dotknuté neboli. To, že údaje neboli zneužité, je zatiaľ len tvrdenie firmy.
+Japonsko. Digitálna agentúra potvrdzuje neoprávnený prístup do služieb cez štátny portál Mynaportal. Možný únik sa týka asi tristotisíc ľudí. Pri deväťtisíc môže ísť o číslo My Number a pri jedenásťtisíc o číslo bankového účtu. Portál je vypnutý od devätnásteho decembra a obnova je plánovaná v januári. Agentúra hovorí o možnosti úniku, nie o potvrdenom čísle, a čísla sa môžu zmeniť.
 
-Vodafone UK. Menej než dvadsaťpäťtisíc zákazníkov z asi tridsiatich miliónov. Prienik bol dvadsiateho druhého decembra, oznámenie prišlo až v nedeľu, dvadsiateho siedmeho. Technické detaily firma neuviedla a nik sa k útoku neprihlásil.
+Americké poisťovne. MetLife, Athene, Allstate a Principal v priebehu pár týždňov oznámili incidenty. Ide o podania burzovému úradu, teda primárny zdroj. Hovoria o čase a opatreniach, nie o tom, ako útočník prišiel. Allstate hovorí, že veríme, že išlo o AI, bez dôkazov. Šéf Athene zasa pripísal AI nástrojom odhalenie prieniku, nie útok. Podľa SecurityWeeku nič tieto prípady nespája. Je to zhoda sektora a času, nie dokázaná kampaň.
 
-Teraz Slovensko a Česko. Dnes som nenašiel žiadny nový incident. Pripomínam len kalendár: obmedzený prístup k portálu Kategorizácia na ministerstve zdravotníctva platí do polnoci dnes a znova od tridsiateho prvého decembra do štvrtého januára.
+Orlando Health. Nemocnica sama pomenovala nástroj ARTEX, ale nepovedala, ako to zistila, ako sa útočníci dostali dnu ani či boli ukradnuté dáta. Obnova môže trvať dni až týždne. Nové je, že nemocnica čelí trom navrhovaným hromadným žalobám. Dve sa odvolávajú na tvrdenie skupiny Vortex z devätnásteho novembra, ktoré nemocnica nepotvrdila.
 
-Na záver z regulácie jedna pripomienka. Povinnosť hlásiť zneužívané zraniteľnosti podľa európskeho nariadenia o kybernetickej odolnosti platí už od jedenásteho septembra. Prvé varovanie do dvadsiatich štyroch hodín. Plná aplikácia nariadenia príde až v decembri budúceho roka.
+Teraz polícia a regulácia.
+
+INTERPOL oznámil predbežné výsledky operácie HAECHI sedem. Štyridsaťosem krajín, päťtisícsedemsto šesťdesiat identifikovaných podozrivých a asi sto štyridsaťdva miliónov dolárov zaistených. V Kambodži sa podarilo získať späť takmer trinásť miliónov po podvode na firmu cez falošný e-mail, vďaka rýchlemu zastaveniu platby. Pripomínam, že ide o predbežné čísla a nie o počet zatknutí. Poučenie je staré: vishing, romantické podvody a podvody s platbami robia stále najväčšiu škodu, a rýchlosť zastavenia platby rozhoduje.
+
+A na Slovensku jedna pripomienka s termínom. Podľa jedného právneho portálu sa k tridsiatemu prvému decembru končí prechodné obdobie zákona o kybernetickej bezpečnosti pre firmy, ktoré boli regulované už pred novelou. Upozorňujem, že som to neoveril voči samotnému zákonu a zdroj je sekundárny. Ak ste stredná alebo veľká firma v regulovanom sektore, oplatí sa to pozrieť priamo v zákone alebo u Národného bezpečnostného úradu. Nový slovenský ani český incident som dnes nenašiel.
 
 A teraz vzory, ktoré sa dnes opakujú.
 
-Prvý. Poverenie bez človeka. Ivanti aj OnePassword: token alebo tajomstvo, ktoré nemá heslo ani druhý faktor, a výmena pôvodného kľúča nestačí, ak si útočník už vytvoril vlastný prístup.
+Prvý. Dôveryhodný zdroj sťahovania je vektor. Hrací web, torrentový portál, balík na PyPI. Používateľ urobil to, čo robí vždy.
 
-Druhý. Dodávateľ, ktorého zákazník nepozná. Sompo a dotazníky, Ivanti a integrácie. Čím menej človek vie o dodávateľovi, tým viac pozná jeho dôsledky.
+Druhý. Poverenie bez človeka. Ivanti, pymilvus, resetovanie hesiel v nemocnici. Obranou je evidencia a výmena, nie ďalší úrad.
 
-Tretí. Tvrdenie o umelej inteligencii s rôznou silou dôkazu. Orlando Health, Ivanti aj PaperCut hovoria o AI nástrojoch, ale zverejnených dôkazov je zatiaľ najmenej. Pýtajme sa, kto to tvrdí, čím to podložil a či je to pozorovanie, alebo odhad.
+Tretí. Tvrdenie o umelej inteligencii s rôznou silou dôkazu. Najsilnejšie sú logy agenta z útočníkovho servera. Slabšie je vyhlásenie výrobcu bez detailov a najslabšie je, že nemocnica alebo poisťovňa niečo pomenuje bez dôkazov. Pýtajme sa, kto to tvrdí a čím to podložil.
 
-Štvrtý. Výpadok je dopad. Papier v nemocnici, služba, ktorá stojí bez záložného riešenia. Škoda sa meria dostupnosťou, nielen počtom ukradnutých záznamov.
+Štvrtý. Výpadok je dopad. Papier v nemocnici, dva týždne bez transakcií, portál, ktorý je vypnutý do januára.
 
 To je dnešný prehľad. Plná verzia s odkazmi a podrobnosťami je v samostatnom súbore.
