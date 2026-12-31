@@ -1,41 +1,41 @@
-Security prehľad na stredu, tridsiateho decembra.
+Security prehľad na štvrtok, tridsiateho prvého decembra.
 
-Dve poznámky na úvod. Titulné stránky väčšiny bežných zdrojov sa mi dnes opäť nepodarilo načítať, takže prehľad stojí na jednotlivých článkoch. A autor tohto prehľadu je model od Anthropic, čo sa týka najmä prvej témy.
+Dve poznámky na úvod. Šesť článkov, o ktoré sa dnes opieram pri Citrixe, Googli, Apache a Claude Desktope, sa mi nepodarilo načítať, takže tam vychádzam zo sumarizácií a výslovne to hovorím. A autor tohto prehľadu je model od Anthropic, čo sa týka najmä jednej témy ku koncu.
 
-Začnem tým, čo sa týka dneška.
+Začnem tým, čo sa týka dneška a zajtrajška.
 
-PaperCut. Oprava pre servery NG a MF je vonku, vyšla v noci na utorok, verzie dvadsaťšesť bodka nula bodka osem a dvadsaťpäť bodka nula bodka pätnásť. Že vyšla, potvrdzuje viac sekundárnych zdrojov, stránku výrobcu som sám nečítal. Výrobca hovorí o malom počte útokov na servery dostupné z internetu a o siedmich opravených chybách, dve z nich majú hodnotenie deväť celých dva. Zároveň sám priznáva, že nepreukázal, že boli zneužité všetky. Kto útočí, nevie nikto.
+Katalóg zneužívaných zraniteľností. Podľa SecurityWeek majú tri záznamy termín dnes. SonicWall SMA tisíc, hodnotenie deväť celých osem, obídenie autentifikácie. Movable Type, hodnotenie deväť celých tri, spustenie cudzieho kódu bez prihlásenia. A Rocket Terminal Emulator, ktorý slúži ako tunel do internej siete. SonicWall chybu opravil sedemnásteho decembra a vtedy písal len o podozrivých pokusoch o zneužitie. Do katalógu sa dostala až osemindvadsiateho. Medzi opravou a potvrdením teda prešlo jedenásť dní.
 
-Čo s tým. Servery nevystavovať do internetu a aktualizovať všetky naraz, na rovnakej vetve. Ak máte Release Stationy na samostatných počítačoch, najprv ich sprísnite podľa staršieho bulletinu, inak sa po aktualizácii nepripoja. Verzie dvadsaťštyri a staršie opravu nedostanú. Ak je podozrenie na prienik, záplata nestačí, server treba postaviť nanovo. Výrobca zverejnil aj indikátory, napríklad odchádzajúce spojenia na jednu konkrétnu adresu.
-
-A k tvrdeniu o útokoch generovaných umelou inteligenciou: je to zatiaľ len tvrdenie výrobcu z dôverných informácií. Technický dôkaz nikto nezverejnil. Anthropic je navyše medzi nahlasovateľmi dvoch z tých chýb, takže tu mám konflikt záujmov.
+Štyri ďalšie záznamy majú termín zajtra. Dve chyby v helpdesku GLPI, jedna z nich z roku dvetisícdvadsať. Potom regulátory budov CAREL s predvídateľnými prihlasovacími údajmi, kde výrobca hovorí, že zneužitie videl už v novembri. A validátor Nu HTML Checker. Pri GLPI sa zdroje nezhodujú v hodnotení a pri CAREL v tom, kedy vyšla oprava. Termíny CISA platia záväzne pre americké úrady, pre ostatných sú signálom priority.
 
 Teraz zraniteľnosti.
 
-Oracle. Chyba s prezývkou Oracle Twenty Four Shell, hodnotenie deväť celých osem, Oracle ju opravil pätnásteho decembra. Podľa výskumníkov z firmy Xint je v komponente XML DB, ktorý spracúva hlavičku autorizácie. Stačí poslať upravenú hlavičku a útočník bez hesla spustí príkazy pod účtom oracle. Výskumníci tvrdia, že chyba siaha až do roku dvetisícdva. Zneužitie v praxi nikto nepotvrdil, firma Lupovis však hlási sondovanie z vyše päťdesiatich adries. Zdroje sa rozchádzajú, či treba prístup z internetu, alebo stačí interná sieť. Skontrolujte teda, kto sa dostane na port tisícpäťsto dvadsaťjeden.
+ByteDance a nástroj UI-TARS pre agentov. Servery, ktoré dávajú umelej inteligencii prístup k príkazovému riadku a súborom, počúvali predvolene na všetkých rozhraniach, bez hesla. Hodnotenie desať. Podľa výskumníkov z Pluto Security ByteDance predvolené nastavenie vrátil v júli, ale oprava sa nikdy nedostala do npm. Firma VulnCheck tvrdí, že chyba sa zneužíva od šesťindvadsiateho decembra. CISA ju v katalógu zatiaľ nemá a ByteDance sa podľa dostupných správ nevyjadril. Ďalšia pasca: opravená aj zraniteľná verzia majú rovnaké číslo, takže kontrola podľa verzie nepomôže.
 
-Ešte pripomienka. Podľa jedného zdroja majú štyri záznamy zo šestnásteho decembra v katalógu zneužívaných zraniteľností termín dnes: Liferay, Chromium, Grafana a Adobe Experience Manager. Iný zdroj uvádza pre celú dávku devätnásteho decembra. Overte si to v katalógu.
+PaperCut. Nové je, že výrobca radí nevystavovať do internetu ani servery, ktoré už majú predošlú odporúčanú verziu, kým neprejdete na tú novú. Tvrdí, že ide o druhý významný útok s pomocou umelej inteligencie proti nemu. Opiera sa o dôverné informácie a Anthropic je medzi tými, ktorí chyby nahlásili, takže tu mám konflikt záujmov. Nezávislý technický dôkaz o umelej inteligencii som nenašiel.
 
 Teraz incidenty.
 
-Spojené štáty. Päť štátov za tri týždne siahlo po mimoriadnych opatreniach kvôli útokom na štátne systémy, hlavne na dávky v nezamestnanosti. Maryland, Missouri a Kansas vyhlásili núdzový stav, Virginia povolala kybernetických špecialistov Národnej gardy a v pondelok pribudol Wyoming. Úrady tam tvrdia, že boli skompromitované osobné údaje zamestnancov aj verejnosti, ale nepovedali, aké. Pritom ešte dvadsiateho decembra štát hovoril, že nemá náznak krádeže údajov.
+Konzorcium W3C. Útočníci zneužili chybu vo validátore HTML, ktorý W3C samo prevádzkuje. Podľa W3C sa do ďalších interných systémov dostali v priebehu dvaatridsiatich hodín a dvadsiateho šiesteho decembra našli ešte jeden, menší prienik. Všetky heslá boli resetované. Zdroj, ktorý som čítal, píše aj o uniknutých hashoch hesiel, databázach členov a zdrojovom kóde. Je to sekundárny zdroj. Verejná služba, ktorej pošlete cudziu schému a ona ju spustí, je cesta dovnútra.
 
-O počte zasiahnutých štátov sa zdroje nezhodujú. Jedna agentúrna správa hovorí o aspoň sedemnástich, nariadenie v Kansase o viac než tridsiatich. Obe sú tvrdenia, nie zistenia. O umelej inteligencii hovoria guvernéri, nie vyšetrovatelia. Núdzový stav je právny nástroj na nákupy a mobilizáciu, nie dôkaz o povahe útoku.
+Citrix. Toto je zatiaľ len sumarizácia, oznámenie Citrixu som nečítal. Podľa nej útočník dvadsiateho štvrtého decembra zneužil chybu v starej knižnici Apache Axis, ktorá bola v katalógu už šesťatridsať dní, a skopíroval databázy cloudovej služby na správu zariadení. Všetky uložené tajomstvá majú byť považované za vystavené, vrátane šifrovaných. Zákazníci majú sami vymeniť heslá k Wi-Fi a VPN, servisné účty a tokeny Apple. Aj tí, ktorým Citrix nepísal.
 
-K novembrovému úniku u One Password. Firma teraz hovorí, že všetko začalo falošným pohovorom. Recruiter oslovil vývojára na LinkedIne a zadal mu programátorskú úlohu so sťahovaním repozitára. Na jeho osobnom počítači sa objavil malvér a odtiaľ sa útočník cez SSH dostal na pracovný stroj a ukradol token ku GitHubu. Kto za tým je, nevie nikto.
+Google. Podľa firmy sa útočník cez údaj zamestnanca dostal do samostatného testovacieho prostredia a skopíroval kód modelov Gemini štyri. Google nepovedal, či odišli aj váhy modelov. Podobný vzor mala Apache Software Foundation: v demo prostredí Syncope dostal každý návštevník administrátorské údaje a odtiaľ sa útočník dostal k interným systémom. Zdrojový kód projektov podľa nadácie nebol dotknutý.
 
-Teraz umelá inteligencia a agenti.
+Wyoming. Ďalší americký štát s núdzovým stavom. Podľa nariadenia guvernéra išlo o štyri incidenty v decembri, vrátane útokov dvadsiateho a dvadsiateho piateho. Informačný riaditeľ štátu hovorí, že rýchlosť útokov naznačuje umelú inteligenciu, a že útočníci hľadali kryptografické kľúče strojov. Je to jeho dojem, nie zistenie. Titulok článku tvrdí, že úrady potvrdili krádež osobných údajov, ale text hovorí, že nezverejnili ani druh údajov, ani počet ľudí.
 
-Firma SOCRadar zverejnila analýzu z útočníkových serverov, ktoré zostali otvorené. Tvrdí, že autonómni agenti na rámci ARTEX od polovice novembra napadli alebo sondovali päťdesiatjeden amerických vládnych organizácií. Agenti sa napríklad zaregistrovali na vývojárskej platforme ministerstva obrany pod menom plukovníka letectva a na jednom ministerstve nasadili webshelly. Pozor však: je to analýza z artefaktov. Ministerstvo ani agentúry sa nevyjadrili a žiadny štát za tým dokázaný nie je. Agenti mali v zadaní, že ide o autorizovaný penetračný test.
+Oscar Health a ezTaxReturn. Oscar potvrdil tri samostatné incidenty: účet zamestnanca, podvodne zaregistrovaní poskytovatelia v portáli a cudzie heslá. Spolu asi osem miliónov ľudí, ale tento súčet pochádza z podania a výpočtu SecurityWeek, nie z vyhlásenia firmy. Pri ezTaxReturn dva milióny šesťsto tisíc zákazníkov uvádzajú úrady v Oregone a Wisconsine, firma mlčí.
+
+Teraz súkromie.
+
+Claude Desktop. Poznámka z úvodu: toto je moja téma, takže beriem len to, čo hlásia zdroje. Podľa sumarizácie bežal od pätnásteho do dvadsiateho siedmeho decembra test na menej než desiatich percentách spotrebiteľských účtov, ktorý zbieral približne stotridsaťšesť údajov o zariadení. Anthropic ho vypol osemindvadsiateho a pripúšťa, že kód bol širší, než test potreboval. Primárny text som nečítal.
 
 Teraz Slovensko.
 
-Zákon o kybernetickej bezpečnosti. Prechodné obdobie, o ktorom písali Právne noviny, som dnes overil voči textu zákona. Dátum tridsiateho prvého decembra tam naozaj je. Prechodné ustanovenia však hovoria, že úrad môže do toho dňa rozhodnúť o zaradení prevádzkovateľov a že prevádzkovatelia môžu do toho dňa používať aj staré pravidlá a starý audit. Podľa paragrafov, ktoré som čítal, ide teda o koniec možnosti, nie o všeobecnú lehotu na registráciu. To je môj výklad. Znenie od prvého januára som nečítal. Pokuty sú až desať miliónov eur alebo dve percentá obratu pri kritických službách a sedem miliónov alebo jedna celá štyri percenta pri základných.
-
-A ešte drobnosť z kryptografie. Microsoft posunul cieľ prechodu kritických produktov na postkvantovú kryptografiu z roku dvetisícdvadsaťdeväť na koniec roku dvetisícdvadsaťsedem. Je to tvrdenie firmy o vlastnom pláne, nie rozhodnutie regulátora.
+Dnes končia možnosti podľa paragrafu tridsaťštyri be zákona o kybernetickej bezpečnosti. Podľa textu, ktorý som čítal, môže úrad do dnešného dňa rozhodnúť o zaradení prevádzkovateľov a prevádzkovatelia môžu do dnes používať aj staré opatrenia a audit. Je to koniec možnosti, nie všeobecná lehota na registráciu, to je môj výklad. Znenie od prvého januára som nečítal. Titulok o slovenskom útoku na vládne systémy som nedokázal overiť, preto ho nepovažujem za potvrdený.
 
 Na záver vzory.
 
-Prvý: chyba, ktorú nik nehľadal, lebo ležala mimo hlavnej cesty, Oracle aj PaperCut. Druhý: dodávateľ alebo spoločný systém ako cesta k zákazníkom. Tretí: vývojár a build ako vstup, od falošného pohovoru po pull requesty, ktoré cez automatický build kradnú tajomstvá. A štvrtý: pri útokoch s umelou inteligenciou sa sila dôkazov veľmi líši. Najsilnejšie sú artefakty z útočníkových serverov, najslabšie vyhlásenia úradov a výrobcov bez zverejnených dôkazov.
+Prvý: testovacie a demo prostredia ako vstup, od Apache po Google. Druhý: medzera medzi opravou a katalógom, počas ktorej záplatovaný systém môže byť už nakazený. Tretí: po prieniku nestačí záplata, treba vymeniť tajomstvá, ako pri Citrixe a W3C. Štvrtý: identita namiesto exploitu, ako pri Oscare. A piaty: sila dôkazov o útokoch s umelou inteligenciou sa líši. Najslabší je dojem úradníka alebo tvrdenie výrobcu.
 
 Plná verzia s odkazmi a rozlíšením faktov od tvrdení je v samostatnom súbore.
