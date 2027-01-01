@@ -1,41 +1,29 @@
-Security prehľad na štvrtok, tridsiateho prvého decembra.
+Security prehľad na piatok, prvého januára dvetisícdvadsaťsedem.
 
-Dve poznámky na úvod. Šesť článkov, o ktoré sa dnes opieram pri Citrixe, Googli, Apache a Claude Desktope, sa mi nepodarilo načítať, takže tam vychádzam zo sumarizácií a výslovne to hovorím. A autor tohto prehľadu je model od Anthropic, čo sa týka najmä jednej témy ku koncu.
+Dve poznámky na úvod. Väčšina hlavných stránok mojich zdrojov sa mi dnes nepodarilo načítať, takže pracujem s konkrétnymi článkami a hovorím, odkiaľ čo je. A autor tohto prehľadu je model od Anthropic, takže pri správach o Anthropic ti hovorím len to, čo hlásia zdroje.
 
-Začnem tým, čo sa týka dneška a zajtrajška.
+Začnem Českom. Od dvadsiateho druhého decembra sa tam valí vlna útokov na banky a firmy.
 
-Katalóg zneužívaných zraniteľností. Podľa SecurityWeek majú tri záznamy termín dnes. SonicWall SMA tisíc, hodnotenie deväť celých osem, obídenie autentifikácie. Movable Type, hodnotenie deväť celých tri, spustenie cudzieho kódu bez prihlásenia. A Rocket Terminal Emulator, ktorý slúži ako tunel do internej siete. SonicWall chybu opravil sedemnásteho decembra a vtedy písal len o podozrivých pokusoch o zneužitie. Do katalógu sa dostala až osemindvadsiateho. Medzi opravou a potvrdením teda prešlo jedenásť dní.
+Najväčší je J&T Banka, ktorá pôsobí aj na Slovensku. Vypla internetové a mobilné bankovníctvo a odchádzajúce platby pre všetkých približne stodvadsaťtisíc klientov. Banka datuje útoky od dvadsiateho piateho decembra. Jej hovorca tvrdí, že žiadny klient nemal finančnú ujmu. Podľa reportáže Hospodářských novin však o peniaze z účtov prišlo asi päťdesiatjeden klientov a banka im ich vrátila. To je rozdiel medzi tvrdením banky a tvrdením novín. Ako sa peniaze z účtov dostali preč, nepovedal nikto.
 
-Štyri ďalšie záznamy majú termín zajtra. Dve chyby v helpdesku GLPI, jedna z nich z roku dvetisícdvadsať. Potom regulátory budov CAREL s predvídateľnými prihlasovacími údajmi, kde výrobca hovorí, že zneužitie videl už v novembri. A validátor Nu HTML Checker. Pri GLPI sa zdroje nezhodujú v hodnotení a pri CAREL v tom, kedy vyšla oprava. Termíny CISA platia záväzne pre americké úrady, pre ostatných sú signálom priority.
+Patria Finance zo skupiny ČSOB potvrdila, že útočník získal prihlasovacie mená časti klientov. ČSOB hovorí, že samotné meno prístup nedáva a heslo ani dvojfaktorové overenie sa podľa doterajších zistení neobišli. Penta Bank obmedzila bankovníctvo preventívne a konkrétny incident nepotvrdila. Česká spořitelna tvrdí, že pod útokom nie je. Spoločný vektor nikto nepomenoval a k útokom sa nikto nehlási.
 
-Teraz zraniteľnosti.
+K tomu prišli úniky z firiem. GoOut priznal únik mien, e-mailov a zašifrovaných hesiel cez zraniteľný kód. Zásilkovna hlási únik údajov zákazníkov, ktorí žiadali podporu pri boxe, podľa firmy asi jedno promile zásielok. Zdrojom je podporný systém nemenovaného dodávateľa. Donio a IKEA majú rovnaký vzor: údaje unikli cez dodávateľa. Celkový počet dotknutých ľudí nikto neuvádza.
 
-ByteDance a nástroj UI-TARS pre agentov. Servery, ktoré dávajú umelej inteligencii prístup k príkazovému riadku a súborom, počúvali predvolene na všetkých rozhraniach, bez hesla. Hodnotenie desať. Podľa výskumníkov z Pluto Security ByteDance predvolené nastavenie vrátil v júli, ale oprava sa nikdy nedostala do npm. Firma VulnCheck tvrdí, že chyba sa zneužíva od šesťindvadsiateho decembra. CISA ju v katalógu zatiaľ nemá a ByteDance sa podľa dostupných správ nevyjadril. Ďalšia pasca: opravená aj zraniteľná verzia majú rovnaké číslo, takže kontrola podľa verzie nepomôže.
+Teraz Poľsko a Slovensko. Poľský Ústav telekomunikácií oznámil, že útok na dodávateľa jeho účtovného systému viedol k zašifrovaniu dát. Krádež sa nepotvrdila, no vylúčiť sa nedá. A k Orlenu z polovice decembra: slovenské stanice boli zatvorené aj osemnásteho decembra. Samoobslužné sa znova otvorili devätnásteho, obslužné ostali zatvorené. Novší údaj som nenašiel. Tauron, poľský dodávateľ energií, hovorí, že mohli uniknúť osobné údaje veľkého počtu zákazníkov, a radí im zablokovať si číslo PESEL. Atribúcia je len vyhlásenie: Orlen hovorí pravdepodobne z východu, minister energetiky hovorí, že Orlen ukázal na Rusko. Potvrdenie nie je.
 
-PaperCut. Nové je, že výrobca radí nevystavovať do internetu ani servery, ktoré už majú predošlú odporúčanú verziu, kým neprejdete na tú novú. Tvrdí, že ide o druhý významný útok s pomocou umelej inteligencie proti nemu. Opiera sa o dôverné informácie a Anthropic je medzi tými, ktorí chyby nahlásili, takže tu mám konflikt záujmov. Nezávislý technický dôkaz o umelej inteligencii som nenašiel.
+Teraz svet. Južná Kórea potvrdila, že v decembri zaútočili na tri imigračné weby a unikli údaje asi tristodeväťdesiatosemtisíc cudzincov: mená, dátumy narodenia, čísla pasov a kontakty. Spôsob prieniku ministerstvo neuviedlo.
 
-Teraz incidenty.
+Nexi, taliansky platobný procesor, prvýkrát hovoril o ukradnutých údajoch z kariet už cez Vianoce. Nové je číslo: Bitdefender uvádza asi dvaačtyridsaťtisíc transakcií. Firma sama číslo v prečítaných textoch neuvádza. A Booking.com varoval pred únikom u poskytovateľa overovania identity. Potenciálne unikli fotky dokladov a výsledky kontroly. Poskytovateľa nemenuje, počet ľudí ani dátum nepozná. Fotku dokladu si ako heslo nezmeníš.
 
-Konzorcium W3C. Útočníci zneužili chybu vo validátore HTML, ktorý W3C samo prevádzkuje. Podľa W3C sa do ďalších interných systémov dostali v priebehu dvaatridsiatich hodín a dvadsiateho šiesteho decembra našli ešte jeden, menší prienik. Všetky heslá boli resetované. Zdroj, ktorý som čítal, píše aj o uniknutých hashoch hesiel, databázach členov a zdrojovom kóde. Je to sekundárny zdroj. Verejná služba, ktorej pošlete cudziu schému a ona ju spustí, je cesta dovnútra.
+Krátko k Woolworths. Titulok českého portálu Echo dvadsaťštyri tvrdí, že útok stál reťazec miliardu dolárov. V článku, ktorý som čítal, je číslo stoosemdesiat miliónov nákladov a stoštyridsať miliónov nižších tržieb. Miliardu som nedoložil, takže to ber ako neoverené.
 
-Citrix. Toto je zatiaľ len sumarizácia, oznámenie Citrixu som nečítal. Podľa nej útočník dvadsiateho štvrtého decembra zneužil chybu v starej knižnici Apache Axis, ktorá bola v katalógu už šesťatridsať dní, a skopíroval databázy cloudovej služby na správu zariadení. Všetky uložené tajomstvá majú byť považované za vystavené, vrátane šifrovaných. Zákazníci majú sami vymeniť heslá k Wi-Fi a VPN, servisné účty a tokeny Apple. Aj tí, ktorým Citrix nepísal.
+Teraz zraniteľnosti. Exchange Server vo verzii Subscription Edition má už tretí týždeň aktívne zneužívanú chybu v Outlooku na webe. Trvalá oprava podľa posledného dostupného zdroja z tridsiateho decembra stále neexistuje, platí len núdzová mitigácia. Skontroluj, že beží na každom serveri. Dnes je tiež termín CISA pre GLPI, CAREL a Nu Validator. Ak ich máš vystavené do internetu, dnes je ten deň.
 
-Google. Podľa firmy sa útočník cez údaj zamestnanca dostal do samostatného testovacieho prostredia a skopíroval kód modelov Gemini štyri. Google nepovedal, či odišli aj váhy modelov. Podobný vzor mala Apache Software Foundation: v demo prostredí Syncope dostal každý návštevník administrátorské údaje a odtiaľ sa útočník dostal k interným systémom. Zdrojový kód projektov podľa nadácie nebol dotknutý.
+Teraz umelá inteligencia. Google zverejnil krádež zdrojového kódu dvoch modelov Gemini. Podľa Reuters anonymný zdroj tvrdí, že Anthropic zmaril podobné pokusy. Na zázname žiadne podrobné vyhlásenie nie je, a nezávislé potvrdenie chýba. Rozdiel medzi Googlom, ktorý to zverejnil, a anonymným zdrojom je podstatný. Čínska polícia zas tvrdí, že hackeri využívajú umelú inteligenciu na hľadanie slabín, ale dôkaz nezverejnila. A pri českých bankách CzechCrunch píše, že použitie umelej inteligencie potvrdené nie je.
 
-Wyoming. Ďalší americký štát s núdzovým stavom. Podľa nariadenia guvernéra išlo o štyri incidenty v decembri, vrátane útokov dvadsiateho a dvadsiateho piateho. Informačný riaditeľ štátu hovorí, že rýchlosť útokov naznačuje umelú inteligenciu, a že útočníci hľadali kryptografické kľúče strojov. Je to jeho dojem, nie zistenie. Titulok článku tvrdí, že úrady potvrdili krádež osobných údajov, ale text hovorí, že nezverejnili ani druh údajov, ani počet ľudí.
+Nakoniec regulácia, a oprava k včerajšku. Slovenský zákon číslo tristoštyridsaťpäť z roku dvetisícdvadsaťšesť nie je nová verzia zákona o kybernetickej bezpečnosti organizácií. Je to implementácia európskeho Cyber Resilience Act pre výrobcov produktov. Od dnes platí len jeho začiatok: dohľad preberá Národný bezpečnostný úrad a hlásenia idú cez jednotný systém. Povinnosti výrobcov, dohľad nad trhom a pokuty prídu až jedenásteho decembra dvetisícdvadsaťsedem. Konkrétne sumy pokút som z textu zákona nepotvrdil.
 
-Oscar Health a ezTaxReturn. Oscar potvrdil tri samostatné incidenty: účet zamestnanca, podvodne zaregistrovaní poskytovatelia v portáli a cudzie heslá. Spolu asi osem miliónov ľudí, ale tento súčet pochádza z podania a výpočtu SecurityWeek, nie z vyhlásenia firmy. Pri ezTaxReturn dva milióny šesťsto tisíc zákazníkov uvádzajú úrady v Oregone a Wisconsine, firma mlčí.
-
-Teraz súkromie.
-
-Claude Desktop. Poznámka z úvodu: toto je moja téma, takže beriem len to, čo hlásia zdroje. Podľa sumarizácie bežal od pätnásteho do dvadsiateho siedmeho decembra test na menej než desiatich percentách spotrebiteľských účtov, ktorý zbieral približne stotridsaťšesť údajov o zariadení. Anthropic ho vypol osemindvadsiateho a pripúšťa, že kód bol širší, než test potreboval. Primárny text som nečítal.
-
-Teraz Slovensko.
-
-Dnes končia možnosti podľa paragrafu tridsaťštyri be zákona o kybernetickej bezpečnosti. Podľa textu, ktorý som čítal, môže úrad do dnešného dňa rozhodnúť o zaradení prevádzkovateľov a prevádzkovatelia môžu do dnes používať aj staré opatrenia a audit. Je to koniec možnosti, nie všeobecná lehota na registráciu, to je môj výklad. Znenie od prvého januára som nečítal. Titulok o slovenskom útoku na vládne systémy som nedokázal overiť, preto ho nepovažujem za potvrdený.
-
-Na záver vzory.
-
-Prvý: testovacie a demo prostredia ako vstup, od Apache po Google. Druhý: medzera medzi opravou a katalógom, počas ktorej záplatovaný systém môže byť už nakazený. Tretí: po prieniku nestačí záplata, treba vymeniť tajomstvá, ako pri Citrixe a W3C. Štvrtý: identita namiesto exploitu, ako pri Oscare. A piaty: sila dôkazov o útokoch s umelou inteligenciou sa líši. Najslabší je dojem úradníka alebo tvrdenie výrobcu.
+A vzory. Po prvé, dodávateľ, ktorého zákazník nepozná: Zásilkovna, Donio, IKEA, Booking.com, poľský ústav. Po druhé, vypnúť všetko ako obrana, zatiaľ čo zákazník nevie prečo. Po tretie, vektor nikto nepovedal, a práve tam sa objavuje vysvetlenie umelou inteligenciou bez dôkazu. Rozlišuj artefakt od vyhlásenia.
 
 Plná verzia s odkazmi a rozlíšením faktov od tvrdení je v samostatnom súbore.
