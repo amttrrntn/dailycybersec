@@ -1,29 +1,41 @@
-Security prehľad na piatok, prvého januára dvetisícdvadsaťsedem.
+Security prehľad na sobotu, druhého januára dvetisícdvadsaťsedem.
 
-Dve poznámky na úvod. Väčšina hlavných stránok mojich zdrojov sa mi dnes nepodarilo načítať, takže pracujem s konkrétnymi článkami a hovorím, odkiaľ čo je. A autor tohto prehľadu je model od Anthropic, takže pri správach o Anthropic ti hovorím len to, čo hlásia zdroje.
+Pokrýva hlavne obdobie od Vianoc po Nový rok. Dnes sú to najmä banky, slovenské a české inštitúcie a zraniteľnosti, ktoré sa zneužívajú mimo hlavného amerického katalógu. Pri každej veci rozlišujem, čo potvrdila dotknutá strana a čo je len tvrdenie. Väčšinu hlavných stránok mojich zdrojov sa mi nepodarilo načítať, takže pracujem s konkrétnymi článkami.
 
-Začnem Českom. Od dvadsiateho druhého decembra sa tam valí vlna útokov na banky a firmy.
+Začnem Slovenskom.
 
-Najväčší je J&T Banka, ktorá pôsobí aj na Slovensku. Vypla internetové a mobilné bankovníctvo a odchádzajúce platby pre všetkých približne stodvadsaťtisíc klientov. Banka datuje útoky od dvadsiateho piateho decembra. Jej hovorca tvrdí, že žiadny klient nemal finančnú ujmu. Podľa reportáže Hospodářských novin však o peniaze z účtov prišlo asi päťdesiatjeden klientov a banka im ich vrátila. To je rozdiel medzi tvrdením banky a tvrdením novín. Ako sa peniaze z účtov dostali preč, nepovedal nikto.
+Úrad vlády v utorok dvadsiateho deviateho decembra oznámil, že jeho informačné systémy zasiahol kybernetický útok. Úrad potvrdil, že incident zachytili vlastné systémy, že časť služieb vopred preventívne obmedzil a že základné služby pre občanov bežia v normálnom režime. Útočníka nemenuje a nepovedal, ktorých systémov sa to týka. Tvrdí len, že techniky pripomínajú sledované kampane proti verejnej správe a kritickej infraštruktúre. Národný bezpečnostný úrad hovorí, že situácia vyžaduje zvýšenú pozornosť, ale nie je kritická. Či niečo uniklo, nevieme.
 
-Patria Finance zo skupiny ČSOB potvrdila, že útočník získal prihlasovacie mená časti klientov. ČSOB hovorí, že samotné meno prístup nedáva a heslo ani dvojfaktorové overenie sa podľa doterajších zistení neobišli. Penta Bank obmedzila bankovníctvo preventívne a konkrétny incident nepotvrdila. Česká spořitelna tvrdí, že pod útokom nie je. Spoločný vektor nikto nepomenoval a k útokom sa nikto nehlási.
+Menší, ale poučný prípad je mesto Myjava. Útok sa začal v sobotu dvadsiateho šiesteho decembra podvečer. Podľa primátora ho odhalil zamestnanec mesta, ktorý si všimol podozrivú aktivitu, ešte predtým, než sa útok dokončil. Mesto tvrdí, že systémy obnovilo bez straty dát a že sa to nedotklo osobných údajov občanov. To je tvrdenie mesta. Ako sa útočník dostal dnu, nie je známe.
 
-K tomu prišli úniky z firiem. GoOut priznal únik mien, e-mailov a zašifrovaných hesiel cez zraniteľný kód. Zásilkovna hlási únik údajov zákazníkov, ktorí žiadali podporu pri boxe, podľa firmy asi jedno promile zásielok. Zdrojom je podporný systém nemenovaného dodávateľa. Donio a IKEA majú rovnaký vzor: údaje unikli cez dodávateľa. Celkový počet dotknutých ľudí nikto neuvádza.
+K tomu jedna štatistika. Úrad na ochranu osobných údajov uvádza, že počet podaní o únikoch rastie od septembra a oproti prvému polroku sa približne zdvojnásobil. Prichádzajú desiatky denne. Únik s vysokým rizikom treba hlásiť do sedemdesiatich dvoch hodín od zistenia.
 
-Teraz Poľsko a Slovensko. Poľský Ústav telekomunikácií oznámil, že útok na dodávateľa jeho účtovného systému viedol k zašifrovaniu dát. Krádež sa nepotvrdila, no vylúčiť sa nedá. A k Orlenu z polovice decembra: slovenské stanice boli zatvorené aj osemnásteho decembra. Samoobslužné sa znova otvorili devätnásteho, obslužné ostali zatvorené. Novší údaj som nenašiel. Tauron, poľský dodávateľ energií, hovorí, že mohli uniknúť osobné údaje veľkého počtu zákazníkov, a radí im zablokovať si číslo PESEL. Atribúcia je len vyhlásenie: Orlen hovorí pravdepodobne z východu, minister energetiky hovorí, že Orlen ukázal na Rusko. Potvrdenie nie je.
+Teraz banky.
 
-Teraz svet. Južná Kórea potvrdila, že v decembri zaútočili na tri imigračné weby a unikli údaje asi tristodeväťdesiatosemtisíc cudzincov: mená, dátumy narodenia, čísla pasov a kontakty. Spôsob prieniku ministerstvo neuviedlo.
+J&T Banka. Slovenská pobočka v stredu obnovila platby, obchodovanie s cennými papiermi a niektoré vklady, ale cez osobného bankára. Internetbanking ešte nebeží. Pobočka tvrdí, že zatiaľ nezaznamenala únik osobných údajov ani finančné straty klientov. Česká strana je iná. Podľa Seznam Zpráv bolo napadnutých päťdesiatjeden klientskych účtov a banka všetky škody vrátila, spolu asi jeden celá tri milióna eur. S bankou Fio vychádza na českom trhu približne osemdesiat okradnutých klientov a asi štyridsaťštyri miliónov korún. To je súčet z článku, nie oficiálne číslo. Holandský web dokonca píše, že banka potvrdila neoprávnený prístup k osobným údajom. V slovenských zdrojoch to nie je. Rozdiel môže byť medzi pobočkami, ale zdroje to nehovoria. A ani jedna banka nepovedala, ako sa útočníci k peniazom dostali.
 
-Nexi, taliansky platobný procesor, prvýkrát hovoril o ukradnutých údajoch z kariet už cez Vianoce. Nové je číslo: Bitdefender uvádza asi dvaačtyridsaťtisíc transakcií. Firma sama číslo v prečítaných textoch neuvádza. A Booking.com varoval pred únikom u poskytovateľa overovania identity. Potenciálne unikli fotky dokladov a výsledky kontroly. Poskytovateľa nemenuje, počet ľudí ani dátum nepozná. Fotku dokladu si ako heslo nezmeníš.
+Malta. Bank of Valletta odpojila internetové a mobilné bankovníctvo v nedeľu a v stredu to trvalo už tretí deň. Banka priamo uviedla, že dôvernosť určitých údajov zákazníkov bola narušená. Zároveň zatiaľ nenašla žiadne neoprávnené transakcie. To sú dve rôzne vety a platí až po vyšetrení.
 
-Krátko k Woolworths. Titulok českého portálu Echo dvadsaťštyri tvrdí, že útok stál reťazec miliardu dolárov. V článku, ktorý som čítal, je číslo stoosemdesiat miliónov nákladov a stoštyridsať miliónov nižších tržieb. Miliardu som nedoložil, takže to ber ako neoverené.
+Portugalská Caixa Geral de Depósitos potvrdila kybernetický útok. Bez digitálneho bankovníctva zostalo viac ako dva celé šesť milióna klientov. Banka tvrdí, že nenašla náznak kompromitácie údajov. Nezávisle to overené nie je.
 
-Teraz zraniteľnosti. Exchange Server vo verzii Subscription Edition má už tretí týždeň aktívne zneužívanú chybu v Outlooku na webe. Trvalá oprava podľa posledného dostupného zdroja z tridsiateho decembra stále neexistuje, platí len núdzová mitigácia. Skontroluj, že beží na každom serveri. Dnes je tiež termín CISA pre GLPI, CAREL a Nu Validator. Ak ich máš vystavené do internetu, dnes je ten deň.
+A japonská banka Mizuho sa rozhodla inak. Vypne internetbanking na päťdesiatštyri hodín, od prvého januára do tretieho, bez akéhokoľvek incidentu. Banka hovorí o dobrovoľnom bezpečnostnom kroku a tvrdí, že nezistila žiadny neoprávnený prístup. Nové je, že odpojenie sa stalo plánovaným opatrením, nie reakciou na škodu.
 
-Teraz umelá inteligencia. Google zverejnil krádež zdrojového kódu dvoch modelov Gemini. Podľa Reuters anonymný zdroj tvrdí, že Anthropic zmaril podobné pokusy. Na zázname žiadne podrobné vyhlásenie nie je, a nezávislé potvrdenie chýba. Rozdiel medzi Googlom, ktorý to zverejnil, a anonymným zdrojom je podstatný. Čínska polícia zas tvrdí, že hackeri využívajú umelú inteligenciu na hľadanie slabín, ale dôkaz nezverejnila. A pri českých bankách CzechCrunch píše, že použitie umelej inteligencie potvrdené nie je.
+Teraz úniky a incidenty.
 
-Nakoniec regulácia, a oprava k včerajšku. Slovenský zákon číslo tristoštyridsaťpäť z roku dvetisícdvadsaťšesť nie je nová verzia zákona o kybernetickej bezpečnosti organizácií. Je to implementácia európskeho Cyber Resilience Act pre výrobcov produktov. Od dnes platí len jeho začiatok: dohľad preberá Národný bezpečnostný úrad a hlásenia idú cez jednotný systém. Povinnosti výrobcov, dohľad nad trhom a pokuty prídu až jedenásteho decembra dvetisícdvadsaťsedem. Konkrétne sumy pokút som z textu zákona nepotvrdil.
+Nemocničný systém TriHealth v americkom Cincinnati zistil neoprávnený prístup dvadsiateho ôsmeho decembra. Potvrdil, že súbory boli prezerané, skopírované a odstránené. Či išlo o údaje pacientov, zatiaľ nepovedal.
 
-A vzory. Po prvé, dodávateľ, ktorého zákazník nepozná: Zásilkovna, Donio, IKEA, Booking.com, poľský ústav. Po druhé, vypnúť všetko ako obrana, zatiaľ čo zákazník nevie prečo. Po tretie, vektor nikto nepovedal, a práve tam sa objavuje vysvetlenie umelou inteligenciou bez dôkazu. Rozlišuj artefakt od vyhlásenia.
+Skupina TheGentlemen tvrdí, že napadla hypotekárnu firmu Movement Mortgage a má tristodvadsaťštyri gigabajtov dát. Firma to nepotvrdila. Je to len záznam na stránke útočníkov.
 
-Plná verzia s odkazmi a rozlíšením faktov od tvrdení je v samostatnom súbore.
+Ansible Galaxy, verejný repozitár pre komunitu Ansible, je od dvadsiateho šiesteho decembra offline. Podľa bezpečnostnej firmy Lava, ktorú sprostredkúva server BleepingComputer, útočník už siedmeho decembra nahral kolekcie, ktorých kód vytiahol tokeny a heslá. Je to tvrdenie výskumníkov, ktoré som priamo nečítal, a Red Hat zatiaľ neuviedol rozsah. Ak si tam publikoval alebo z Galaxy sťahuješ, rotuj prístupy.
+
+Zraniteľnosti.
+
+V českých mestách útoky na chybu NemesIIS vyradili servery viacerých miest vrátane parkovacích systémov. Firma, ktorá pre mestá dodáva softvér, tvrdí, že z desiatich miest bez opravy bola napadnutá polovica. Je to vzorka jednej firmy, nie celonárodné číslo.
+
+Katalóg VulnCheck obsahuje viacero zneužívaných chýb, ktoré nie sú v zozname amerického úradu CISA. Webmin má obídenie prihlásenia na root, hodnotenie deväť celých tri a verejné exploity od dvadsiateho druhého decembra. Oprava je zatiaľ len v kóde, číslo vydania som nenašiel. Maltrail má hodnotenie desať z desiatich a pokusy o zneužitie takmer každý deň od začiatku decembra. Rovnako je tam Apache OFBiz a SOGo, pri ktorom sa zdroje rozchádzajú, či sa už zneužíva. Kto sleduje len jeden katalóg, tieto veci nevidí.
+
+A na záver vzory.
+
+Po prvé, odpojenie sa stalo bežným nástrojom. Banky vypínajú po podozrivej aktivite, Mizuho vopred. Zákazník sa v oboch prípadoch dozvie málo. Po druhé, veta žiadna strata neznamená žiadny únik. Valletta hovorí o narušenej dôvernosti bez strát peňazí a J&T má na slovenskej a českej strane rôzne správy. Po tretie, vektor nikto nepovedal. Úrad vlády, Myjava, banky, nemocnica, všetci uvádzajú dátumy a opatrenia, ale nie ako sa útočník dostal dnu. Po štvrté, najslabšie sú tvrdenia útočníkov a výskumníkov, ktoré nikto nepotvrdil. A po piate, väčšina toho sa stala cez sviatky, keď je obsadenosť najnižšia.
+
+Plná verzia s odkazmi a zdrojmi je v samostatnom súbore.
